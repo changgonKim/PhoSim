@@ -1,0 +1,189 @@
+cleardefacts
+contaminationmode 0
+windshake 0
+atmospheremode 0
+cleartracking
+diffractionmode 1
+clearopacity
+clearturbulence
+detectormode 1
+coatingmode 0
+pixelerror 0
+pixelsize 0.1
+blooming 0
+fringing 0
+chargesharing 0
+impurityvariation 0
+atmosphericdispersion 0
+clearclouds
+perturbationmode 2
+fieldanisotropy 0
+saturation 1
+backgroundmode 0
+windshakemode 0
+zernikemode 1
+straylight 0
+deadlayer 0
+chargediffusion 0
+sensorrefraction 0
+photoelectric 0
+dopingflag 0
+esatflag 0
+vsatflag 0
+atmosphericdispcenter 0
+eventfile 0
+ipoly 1 1 0
+ipoly 1 2 9.3254930916229
+ipoly 1 3 0
+ipoly 1 4 -0.0083899399723601
+ipoly 1 5 0
+ipoly 1 6 1.85968750870274E-05
+ipoly 1 7 0
+ipoly 1 8 0
+ipoly 1 9 -0.224232064732219
+ipoly 1 10 0
+ipoly 1 11 0.000938806823406504
+ipoly 1 12 0
+ipoly 1 13 0
+ipoly 1 14 8.57325483957251
+ipoly 1 15 0
+ipoly 1 16 -0.0083061821790968
+ipoly 1 17 0
+ipoly 1 18 -2.93154183596265E-05
+ipoly 1 19 0
+ipoly 1 20 0
+ipoly 1 21 -0.206144449522967
+ipoly 1 22 0
+ipoly 1 23 0.00174443497167706
+ipoly 1 24 0
+ipoly 1 25 0
+ipoly 1 26 0
+ipoly 1 27 0
+ipoly 1 28 -0.000829437583128808
+ipoly 1 29 0
+ipoly 1 30 -6.17821821118311E-05
+ipoly 1 31 0
+ipoly 1 32 0
+ipoly 1 33 0
+ipoly 1 34 0
+ipoly 1 35 0.000576756984511998
+ipoly 1 36 0
+ipoly 1 37 0
+ipoly 1 38 0
+ipoly 1 39 0
+ipoly 1 40 0
+ipoly 1 41 0
+ipoly 1 42 -0.000143323989753379
+ipoly 1 43 0
+ipoly 1 44 0
+ipoly 1 45 0
+ipoly 1 46 0
+ipoly 1 47 0
+ipoly 1 48 0
+ipoly 2 1 0
+ipoly 2 2 6.03868324863954
+ipoly 2 3 0
+ipoly 2 4 0.0229859950427312
+ipoly 2 5 0
+ipoly 2 6 0.000398774640627612
+ipoly 2 7 0
+ipoly 2 8 0
+ipoly 2 9 -0.109644547429916
+ipoly 2 10 0
+ipoly 2 11 5.77803457566005E-05
+ipoly 2 12 0
+ipoly 2 13 0
+ipoly 2 14 5.33229149750839
+ipoly 2 15 0
+ipoly 2 16 0.0455634730128238
+ipoly 2 17 0
+ipoly 2 18 0.00101549155559001
+ipoly 2 19 0
+ipoly 2 20 0
+ipoly 2 21 -0.0968414840245738
+ipoly 2 22 0
+ipoly 2 23 0.000615923245686308
+ipoly 2 24 0
+ipoly 2 25 0
+ipoly 2 26 0
+ipoly 2 27 0
+ipoly 2 28 0.0217159743672511
+ipoly 2 29 0
+ipoly 2 30 0.00108317543452563
+ipoly 2 31 0
+ipoly 2 32 0
+ipoly 2 33 0
+ipoly 2 34 0
+ipoly 2 35 3.31427497477955E-05
+ipoly 2 36 0
+ipoly 2 37 0
+ipoly 2 38 0
+ipoly 2 39 0
+ipoly 2 40 0
+ipoly 2 41 0
+ipoly 2 42 0.000188300192009189
+ipoly 2 43 0
+ipoly 2 44 0
+ipoly 2 45 0
+ipoly 2 46 0
+ipoly 2 47 0
+ipoly 2 48 0
+ipoly 3 1 0
+ipoly 3 2 8.19773125295395
+ipoly 3 3 0
+ipoly 3 4 0.034856565347944
+ipoly 3 5 0
+ipoly 3 6 0.000333159669417588
+ipoly 3 7 0
+ipoly 3 8 0
+ipoly 3 9 -0.0647509805255919
+ipoly 3 10 0
+ipoly 3 11 -0.00082626571086365
+ipoly 3 12 0
+ipoly 3 13 0
+ipoly 3 14 8.02642514488888
+ipoly 3 15 0
+ipoly 3 16 0.0699038069604157
+ipoly 3 17 0
+ipoly 3 18 0.000988912612293561
+ipoly 3 19 0
+ipoly 3 20 0
+ipoly 3 21 -0.0633361277366161
+ipoly 3 22 0
+ipoly 3 23 -0.00158543308812769
+ipoly 3 24 0
+ipoly 3 25 0
+ipoly 3 26 0
+ipoly 3 27 0
+ipoly 3 28 0.0348204821292959
+ipoly 3 29 0
+ipoly 3 30 0.00102090604248627
+ipoly 3 31 0
+ipoly 3 32 0
+ipoly 3 33 0
+ipoly 3 34 0
+ipoly 3 35 -0.000798641920873023
+ipoly 3 36 0
+ipoly 3 37 0
+ipoly 3 38 0
+ipoly 3 39 0
+ipoly 3 40 0
+ipoly 3 41 0
+ipoly 3 42 0.000262368432007412
+ipoly 3 43 0
+ipoly 3 44 0
+ipoly 3 45 0
+ipoly 3 46 0
+ipoly 3 47 0
+ipoly 3 48 0
+
+
+
+
+
+
+
+
+
+
+

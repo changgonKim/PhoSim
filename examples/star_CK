@@ -1,0 +1,5 @@
+rightascension 0
+declination 0
+filter 0
+vistime 100000000
+object 0 0.0 0.0 20 ../sky/sed_flat.txt 0 0 0 0 0 0 point none none

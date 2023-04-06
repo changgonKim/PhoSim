@@ -1,0 +1,12 @@
+onlyopticsmode 1
+cleardefacts
+contaminationmode 0
+windshake 0
+atmospheremode 0
+detectormode 0
+clearopacity
+clearturbulence
+cleartracking
+clearclouds
+backgroundmode 0
+eventfile 0
