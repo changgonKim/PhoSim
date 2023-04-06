@@ -4,7 +4,13 @@ See https://bitbucket.org/phosim/phosim_release/wiki/Home for documentation.
 
 ## Getting Started
 
-First move the file under /data, /example, and /commands for the configuration of the MESSIER telescope.
+First move the file under /data, /examples, and /commands for the configuration of the MESSIER telescope.
+
+### Location of the essential files:
+
+/data/CK_messier_XYpol_3mirror_v0.5_6thorder
+/examples/star_CK
+/command/CK_messier_3mirror_6thorder
 
 ### Running simulation
 
