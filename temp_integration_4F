@@ -1,0 +1,23 @@
+#!/bin/csh -f
+## @package ./phosim
+## @file ./phosim
+## @brief script to run all validation integration tests
+##
+## @brief Created by:
+## @author John R. Peterson (Purdue)
+##
+## @brief Modified by:
+## @author En-Hsin Peng (Purdue)
+##
+## @warning This code is not fully validated
+## and not ready for full release.  Please
+## treat results with caution.
+##
+
+
+#SECOND THREAD
+
+cd /Users/$USER/phosim_core ;
+./phosim validation/testPhosim/testCatalogs/validation_4F_000_catalog -c validation/validation_4F_commands -o validation/testPhosim -e 0 -i wiyn_odi;
+./phosim validation/testPhosim/testCatalogs/validation_4F_001_catalog -c validation/validation_4F_commands -o validation/testPhosim -e 0 -i wiyn_odi;
+./phosim validation/testPhosim/testCatalogs/validation_4F_002_catalog -c validation/validation_4F_commands -o validation/testPhosim -e 0 -i wiyn_odi;
