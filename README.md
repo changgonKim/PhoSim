@@ -24,12 +24,3 @@ $ ./phosim examples/star_CK -c command/CK_messier_3mirror_6thorder -i CK_messier
 
 To change the exposure time, edit the exptime on the star_CK file.
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
-
-## Acknowledgments
-
-* Hat tip to anyone whose code was used
-* Inspiration
-* etc
