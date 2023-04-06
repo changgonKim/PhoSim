@@ -9,7 +9,9 @@ First move the file under /data, /examples, and /commands for the configuration 
 ### Location of the essential files:
 
 /data/CK_messier_XYpol_3mirror_v0.5_6thorder
+
 /examples/star_CK
+
 /command/CK_messier_3mirror_6thorder
 
 ### Running simulation
