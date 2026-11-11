@@ -1,0 +1,3 @@
+pupil      1 0
+primary    2 1
+Det        3 2

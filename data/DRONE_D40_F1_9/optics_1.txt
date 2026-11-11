@@ -1,0 +1,18 @@
+#
+# @package phosim
+# @brief phosim data file
+#
+# @brief Created by:
+# @author John R. Peterson (Purdue)
+#
+# @brief Modified by:
+#
+#  @warning Please treat results using PhoSim with caution as this project is in active development.
+#  @warning This material is copyrighted and subject to a open source license with restrictions.  See COPYING for details.
+#
+optics none 0.300  1.2  0.750  0.32 1 1 0
+filter	filter	0	0	20	0.0	0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 filter_1.txt	silica.txt none
+primary	mirror	1203.53786	-200	506.260859	0.0	-1.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 none	vacuum none
+SM	mirror	112.5000001	221.6128940719249	94.5522657468356	0	-0.667121517	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 none	vacuum none
+teritary	mirror	151.9394554	-65.5528336947346	150.927680852263 	0.0	-0.083007894	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 none	vacuum none
+image	det	0.0	57.4172196044138	10.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 none	vacuum none

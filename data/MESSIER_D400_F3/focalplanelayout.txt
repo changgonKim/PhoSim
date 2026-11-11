@@ -1,0 +1,13 @@
+#
+# @package phosim
+# @brief phosim data file
+#
+# @brief Created by:
+# @author John R. Peterson (Purdue)
+#
+# @brief Modified by:
+#
+#  @warning Please treat results using PhoSim with caution as this project is in active development.
+#  @warning This material is copyrighted and subject to a open source license with restrictions.  See COPYING for details.
+#
+chip	0.0 0.0	0.194 2048 2048 silicon CCD frame 0.0 0.0	Group0 0.0 0.0 0.0 0.0 0.0 0.0 sensor.txt 0.0

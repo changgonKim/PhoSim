@@ -1,0 +1,86 @@
+cleardefacts
+contaminationmode 0
+windshake 0
+atmospheremode 0
+cleartracking
+diffractionmode 1
+clearopacity
+clearturbulence
+detectormode 0
+coatingmode 1
+pixelerror 0
+blooming 0
+fringing 0
+chargesharing 0
+impurityvariation 0
+atmosphericdispersion 0
+clearclouds
+perturbationmode 2
+fieldanisotropy 0
+saturation 1
+backgroundmode 0
+windshakemode 0
+zernikemode 1
+pixelsize 0.1
+straylight 0
+deadlayer 0
+chargediffusion 0
+sensorrefraction 0
+photoelectric 0
+dopingflag 0
+esatflag 0
+vsatflag 0
+atmosphericdispcenter 0
+eventfile 1
+ipoly 2 1 0
+ipoly 2 2 16.666668
+ipoly 2 3 0
+ipoly 2 4 0
+ipoly 2 5 0
+ipoly 2 6 0
+ipoly 2 7 0
+ipoly 2 8 0
+ipoly 2 9 0
+ipoly 2 10 0
+ipoly 2 11 0
+ipoly 2 12 0
+ipoly 2 13 0
+ipoly 2 14 16.666668
+ipoly 2 15 0
+ipoly 2 16 0
+ipoly 2 17 0
+ipoly 2 18 0
+ipoly 2 19 0
+ipoly 2 20 0
+ipoly 2 21 0
+ipoly 2 22 0
+ipoly 2 23 0
+ipoly 2 24 0
+ipoly 2 25 0
+ipoly 2 26 0
+ipoly 2 27 0
+ipoly 2 28 0
+ipoly 2 29 0
+ipoly 2 30 0
+ipoly 2 31 0
+ipoly 2 32 0
+ipoly 2 33 0
+ipoly 2 34 0
+ipoly 2 35 0
+ipoly 2 36 0
+ipoly 2 37 0
+ipoly 2 38 0
+ipoly 2 39 0
+ipoly 2 40 0
+ipoly 2 41 0
+ipoly 2 42 0
+ipoly 2 43 0
+ipoly 2 44 0
+ipoly 2 45 0
+ipoly 2 46 0
+ipoly 2 47 0
+ipoly 2 48 0
+
+
+
+

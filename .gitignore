@@ -1,0 +1,16 @@
+# Build artifacts
+*.o
+source/ancillary/test_random
+source/ancillary/test_readtext
+source/trim/test_trim
+__pycache__/
+
+# Run leftovers / local env
+phosim0000.cmd
+phosim0000.inst
+.python-version
+
+# Simulation outputs
+*.fits
+*.fits.gz
+*.fit

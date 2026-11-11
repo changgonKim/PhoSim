@@ -1,0 +1,18 @@
+#
+# @package phosim
+# @brief phosim data file
+#
+# @brief Created by:
+# @author John R. Peterson (Purdue)
+#
+# @brief Modified by:
+#
+#  @warning Please treat results using PhoSim with caution as this project is in active development.
+#  @warning This material is copyrighted and subject to a open source license with restrictions.  See COPYING for details.
+#
+optics none 0.532  0.534  0.533  0.31 1 1 0
+pupil	lens	0	0	203.1865	0.0	0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 none	vacuum none
+primary	mirror	2293.741534	-1000	879.5	0.0	-1.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 none	vacuum none
+secondary	mirror	697.587555	740.8329354788146	542.0	0.0	-0.290209281	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 none	vacuum none
+teritary	mirror	1117.917432	-692.787924706667	470.0	0.0	-0.226626942	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 none	vacuum none
+image	det	0.0	726.6824580778524	10.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 none	vacuum none

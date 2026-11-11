@@ -1,0 +1,14 @@
+primaryz 1 body 5 random 0 0.0 -100.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+primaryphi 1 body 0 random 1 0.0 3.141592653589793 0.0 0.0 0.0 0.0 0.0 3.141592653589793 0.0
+primarytheta 1 body 2 random 2 0.0 5.899212871740834 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+secondaryy 2 body 4 random 3 0.0 -76.41242075 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+secondaryz 2 body 5 random 4 0.0 -20.87262196 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+secondaryphi 2 body 0 random 5 0.0 3.141592653589793 0.0 0.0 0.0 0.0 0.0 3.141592653589793 0.0
+secondarytheta 2 body 2 random 6 0.0 6.03883921190038 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+teritaryy 3 body 4 random 7 0.0 -105.3543431 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+teritaryz 3 body 5 random 8 0.0 -121.8051 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+teritarytheta 3 body 2 random 9 0.0 6.254005455291573 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+imagey 4 body 4 random 10 0.0 -136.1282741 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+imagez 4 body 5 random 11 0.0 15.23760278 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+imagephi 4 body 0 random 12 0.0 3.141592653589793 0.0 0.0 0.0 0.0 0.0 3.141592653589793 0.0
+imagetheta 4 body 2 random 13 0.0 6.06229233063652 0.0 0.0 0.0 0.0 0.0 0.0 0.0

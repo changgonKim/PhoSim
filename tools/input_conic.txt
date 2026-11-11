@@ -1,0 +1,2 @@
+2   M1    mirror  none  air  none
+3   D     det    none       air  none

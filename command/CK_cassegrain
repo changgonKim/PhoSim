@@ -1,0 +1,35 @@
+cleardefacts
+contaminationmode 0
+windshake 0
+atmospheremode 0
+cleartracking
+diffractionmode 1
+clearopacity
+clearturbulence
+detectormode 0
+coatingmode 0
+pixelerror 0
+blooming 0
+fringing 0
+chargesharing 0
+impurityvariation 0
+atmosphericdispersion 0
+clearclouds
+perturbationmode 2
+fieldanisotropy 0
+saturation 1
+backgroundmode 0
+windshakemode 0
+zernikemode 0
+pixelsize 0.5
+straylight 0
+deadlayer 0
+chargediffusion 0
+sensorrefraction 0
+photoelectric 0
+dopingflag 0
+esatflag 0
+vsatflag 0
+atmosphericdispcenter 0
+eventfile 0
+

@@ -1,0 +1,17 @@
+cleardefacts
+atmospheremode 0
+cleartracking
+diffractionmode 0
+clearopacity
+clearturbulence
+detectormode 0
+opticsonlymode 1
+lascatprob 0.0
+coatingmode 1
+clearclouds
+perturbationmode 2
+backgroundmode 0
+zernikemode 0
+pixelsize 17
+eventfile 0
+saturation 0
