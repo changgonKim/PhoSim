@@ -1,0 +1,2 @@
+# scattering-only coating file (no reflectance table -> throughput unchanged): scattering sigma[m] B[m] C
+scattering 0.0 0.046 3.1

@@ -1,0 +1,10 @@
+A_R2 /home/irlab/Desktop/changgon/phosim/runs/20261114_153459_w480_R2_w480_A_R2
+A_R4 /home/irlab/Desktop/changgon/phosim/runs/20261114_153749_w480_R4_w480_A_R4
+A_W /home/irlab/Desktop/changgon/phosim/runs/20261114_154035_w480_W_w480_A_W
+A_R4M1 /home/irlab/Desktop/changgon/phosim/runs/20261114_154316_w480_R4M1_w480_A_R4M1
+B_s0 /home/irlab/Desktop/changgon/phosim/runs/20261114_154557_w480_s0_w480_B_s0
+B_R1 /home/irlab/Desktop/changgon/phosim/runs/20261114_154848_w480_R1_w480_B_R1
+B_R2 /home/irlab/Desktop/changgon/phosim/runs/20261114_155137_w480_R2_w480_B_R2
+B_R3 /home/irlab/Desktop/changgon/phosim/runs/20261114_155426_w480_R3_w480_B_R3
+B_R4 /home/irlab/Desktop/changgon/phosim/runs/20261114_155718_w480_R4_w480_B_R4
+B_W /home/irlab/Desktop/changgon/phosim/runs/20261114_160011_w480_W_w480_B_W

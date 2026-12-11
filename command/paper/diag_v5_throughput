@@ -1,0 +1,183 @@
+cleardefacts
+contaminationmode 0
+windshake 0
+atmospheremode 0
+cleartracking
+diffractionmode 1
+clearopacity
+clearturbulence
+detectormode 0
+coatingmode 0
+pixelerror 0
+pixelsize 0.193671875
+blooming 0
+fringing 0
+chargesharing 0
+impurityvariation 0
+atmosphericdispersion 0
+clearclouds
+perturbationmode 2
+fieldanisotropy 0
+saturation 0
+backgroundmode 0
+zernikemode 1
+straylight 0
+eventfile 1
+ipoly 1 1 0
+ipoly 1 2 8.57343249679124
+ipoly 1 3 0.206150857224588
+ipoly 1 4 -0.000829471959128025
+ipoly 1 5 -0.000576786864247324
+ipoly 1 6 -0.000143332899929107
+ipoly 1 7 0
+ipoly 1 8 0
+ipoly 1 9 0
+ipoly 1 10 0
+ipoly 1 11 0
+ipoly 1 12 0
+ipoly 1 13 0
+ipoly 1 14 9.32568633691854
+ipoly 1 15 0.224239034661159
+ipoly 1 16 -0.00830652642840278
+ipoly 1 17 -0.00174452534467061
+ipoly 1 18 -6.17860229908075E-05
+ipoly 1 19 0
+ipoly 1 20 0
+ipoly 1 21 0
+ipoly 1 22 0
+ipoly 1 23 0
+ipoly 1 24 0
+ipoly 1 25 0
+ipoly 1 26 0
+ipoly 1 27 0
+ipoly 1 28 -0.00839028769300434
+ipoly 1 29 -0.000938855459660832
+ipoly 1 30 -2.93172408425825E-05
+ipoly 1 31 0
+ipoly 1 32 0
+ipoly 1 33 0
+ipoly 1 34 0
+ipoly 1 35 0
+ipoly 1 36 0
+ipoly 1 37 0
+ipoly 1 38 0
+ipoly 1 39 0
+ipoly 1 40 0
+ipoly 1 41 0
+ipoly 1 42 1.85980312188501E-05
+ipoly 1 43 0
+ipoly 1 44 0
+ipoly 1 45 0
+ipoly 1 46 0
+ipoly 1 47 0
+ipoly 1 48 0
+ipoly 2 1 0
+ipoly 2 2 5.32704861739234
+ipoly 2 3 0.0966986926560529
+ipoly 2 4 0.0216732916753211
+ipoly 2 5 -3.30613422762771E-05
+ipoly 2 6 0.000187745309570933
+ipoly 2 7 0
+ipoly 2 8 0
+ipoly 2 9 0
+ipoly 2 10 0
+ipoly 2 11 0
+ipoly 2 12 0
+ipoly 2 13 0
+ipoly 2 14 6.03274582148534
+ipoly 2 15 0.10948287812945
+ipoly 2 16 0.0454739181234609
+ipoly 2 17 -0.000614410373204023
+ipoly 2 18 0.00107998353641998
+ipoly 2 19 0
+ipoly 2 20 0
+ipoly 2 21 0
+ipoly 2 22 0
+ipoly 2 23 0
+ipoly 2 24 0
+ipoly 2 25 0
+ipoly 2 26 0
+ipoly 2 27 0
+ipoly 2 28 0.0229408161284204
+ipoly 2 29 -5.76384217494709E-05
+ipoly 2 30 0.0010124991081348
+ipoly 2 31 0
+ipoly 2 32 0
+ipoly 2 33 0
+ipoly 2 34 0
+ipoly 2 35 0
+ipoly 2 36 0
+ipoly 2 37 0
+ipoly 2 38 0
+ipoly 2 39 0
+ipoly 2 40 0
+ipoly 2 41 0
+ipoly 2 42 0.000397599532718561
+ipoly 2 43 0
+ipoly 2 44 0
+ipoly 2 45 0
+ipoly 2 46 0
+ipoly 2 47 0
+ipoly 2 48 0
+ipoly 3 1 0
+ipoly 3 2 7.76574270227784
+ipoly 3 3 0.060275769577722
+ipoly 3 4 0.0325954105142759
+ipoly 3 5 0.000735367100764833
+ipoly 3 6 0.000237626073674473
+ipoly 3 7 0
+ipoly 3 8 0
+ipoly 3 9 0
+ipoly 3 10 0
+ipoly 3 11 0
+ipoly 3 12 0
+ipoly 3 13 0
+ipoly 3 14 7.93148512615244
+ipoly 3 15 0.0616222576524169
+ipoly 3 16 0.0654368677586004
+ipoly 3 17 0.0014598223596861
+ipoly 3 18 0.000924630652439559
+ipoly 3 19 0
+ipoly 3 20 0
+ipoly 3 21 0
+ipoly 3 22 0
+ipoly 3 23 0
+ipoly 3 24 0
+ipoly 3 25 0
+ipoly 3 26 0
+ipoly 3 27 0
+ipoly 3 28 0.0326291879708931
+ipoly 3 29 0.000760802312499448
+ipoly 3 30 0.000895654326507718
+ipoly 3 31 0
+ipoly 3 32 0
+ipoly 3 33 0
+ipoly 3 34 0
+ipoly 3 35 0
+ipoly 3 36 0
+ipoly 3 37 0
+ipoly 3 38 0
+ipoly 3 39 0
+ipoly 3 40 0
+ipoly 3 41 0
+ipoly 3 42 0.00030174142348097
+ipoly 3 43 0
+ipoly 3 44 0
+ipoly 3 45 0
+ipoly 3 46 0
+ipoly 3 47 0
+ipoly 3 48 0
+
+
+
+
+
+
+
+
+
+
+
+# --- v5.6.1 apples-to-apples: switch off default large-angle scattering (lascatprob 0.135)
+lascatprob 0
+throughputfile 1

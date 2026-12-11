@@ -1,0 +1,29 @@
+{
+ "5": {
+  "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_000220_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_t5n_F5_t5n_F5",
+  "exit": "0",
+  "elapsed": 36.0,
+  "wall": 37.47402024269104,
+  "empty": false,
+  "a": 0.02,
+  "b": 0.0,
+  "c": 0.0,
+  "dx_px": -104.11985263101985,
+  "dy_px": 3.111863505519068,
+  "fwhm": 12.935426588102349,
+  "fwhm_mom": 16.32679856104851,
+  "ee50": 8.543111634308941,
+  "ee80": 15.631832047593267,
+  "peak": 11332.0,
+  "total": 2717691.0,
+  "ee_frac": 0.9923103840723614,
+  "tries": 1,
+  "first": {
+   "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_000220_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_t5n_F5_t5n_F5",
+   "dx_px": -104.11985263101985,
+   "dy_px": 3.111863505519068,
+   "a": 0.02,
+   "b": 0.0
+  }
+ }
+}

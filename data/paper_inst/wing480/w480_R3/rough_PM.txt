@@ -1,0 +1,3 @@
+# scattering-only coating file (no reflectance table -> throughput unchanged)
+# scattering sigma[m, per-mirror total rms] B[m] C
+scattering 2.32e-9 0.001 1.3

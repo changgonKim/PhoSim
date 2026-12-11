@@ -1,0 +1,56 @@
+9-FIELD PSF SIMULATION AT 600 nm - SUMMARY (plain text)
+Generated from pipeline/fields/*600.json
+
+IMAGE ORIENTATION: per-field PSF images are rotated 180 deg relative to the Zemax image plane
+(+RA/+X appears at -x, +Dec/+Y at -y). Flip BOTH axes (rotate 180 deg) before comparing with Zemax Huygens PSFs.
+
+A: original radii (PM 211.23, SM 94.64, TM 133.87, Det 49.716), image surface slid in-plane, 0.599-0.601 um
+  F1 (X -2.25, Y +0.75): offset +1.12, -0.46 px; FWHM 13.06 px (2.529 um), moment FWHM 21.53 px; EE50 10.48 px (2.030 um); EE80 19.54 px (3.784 um); peak 3820; total 1.078e+06; runtime 55 s; recentred no
+  F2 (X +0.00, Y +0.75): offset -0.01, -0.28 px; FWHM 11.91 px (2.307 um), moment FWHM 12.63 px; EE50 6.53 px (1.265 um); EE80 11.67 px (2.261 um); peak 12084; total 2.086e+06; runtime 56 s; recentred no
+  F3 (X +2.25, Y +0.75): offset -2.86, -0.53 px; FWHM 13.10 px (2.538 um), moment FWHM 21.65 px; EE50 10.56 px (2.045 um); EE80 19.52 px (3.781 um); peak 3727; total 1.078e+06; runtime 55 s; recentred no
+  F4 (X -2.25, Y +0.00): offset -0.02, +0.09 px; FWHM 10.83 px (2.097 um), moment FWHM 11.36 px; EE50 5.80 px (1.123 um); EE80 10.76 px (2.084 um); peak 7620; total 1.142e+06; runtime 54 s; recentred no
+  F5 (X +0.00, Y +0.00): offset -0.01, -0.04 px; FWHM 9.23 px (1.787 um), moment FWHM 11.56 px; EE50 5.74 px (1.111 um); EE80 11.47 px (2.222 um); peak 20803; total 2.546e+06; runtime 57 s; recentred no
+  F6 (X +2.25, Y +0.00): offset -0.03, -0.37 px; FWHM 10.75 px (2.082 um), moment FWHM 11.52 px; EE50 5.96 px (1.155 um); EE80 10.86 px (2.104 um); peak 7596; total 1.142e+06; runtime 54 s; recentred no
+  F7 (X -2.25, Y -0.75): offset -0.58, +0.02 px; FWHM 12.13 px (2.350 um), moment FWHM 16.60 px; EE50 8.03 px (1.555 um); EE80 16.02 px (3.102 um); peak 5067; total 1.058e+06; runtime 54 s; recentred no
+  F8 (X +0.00, Y -0.75): offset -0.01, -0.02 px; FWHM 16.72 px (3.238 um), moment FWHM 23.98 px; EE50 12.33 px (2.388 um); EE80 20.26 px (3.923 um); peak 4224; total 2.098e+06; runtime 56 s; recentred no
+  F9 (X +2.25, Y -0.75): offset +0.52, +0.04 px; FWHM 12.09 px (2.342 um), moment FWHM 16.60 px; EE50 8.03 px (1.555 um); EE80 16.04 px (3.107 um); peak 5057; total 1.059e+06; runtime 54 s; recentred no
+
+B': presentation semi-diameters (PM 260.2231, SM 92.3970, TM 188.8015, Det 100) with ipoly rescaled (sag unchanged)
+  F1 (X -2.25, Y +0.75): offset +0.07, +0.07 px; FWHM 12.62 px (2.444 um), moment FWHM 24.78 px; EE50 12.02 px (2.328 um); EE80 22.12 px (4.284 um); peak 5496; total 1.749e+06; runtime 55 s; recentred yes
+  F2 (X +0.00, Y +0.75): offset -0.01, -0.02 px; FWHM 12.14 px (2.350 um), moment FWHM 12.70 px; EE50 6.53 px (1.265 um); EE80 11.58 px (2.243 um); peak 12589; total 2.288e+06; runtime 56 s; recentred no
+  F3 (X +2.25, Y +0.75): offset -0.04, +0.09 px; FWHM 12.57 px (2.435 um), moment FWHM 24.77 px; EE50 12.01 px (2.326 um); EE80 22.16 px (4.291 um); peak 5527; total 1.753e+06; runtime 55 s; recentred yes
+  F4 (X -2.25, Y +0.00): offset +0.26, -0.22 px; FWHM 11.18 px (2.165 um), moment FWHM 13.87 px; EE50 6.77 px (1.311 um); EE80 14.27 px (2.764 um); peak 10093; total 1.81e+06; runtime 55 s; recentred no
+  F5 (X +0.00, Y +0.00): offset -0.01, -0.08 px; FWHM 9.21 px (1.785 um), moment FWHM 11.56 px; EE50 5.77 px (1.118 um); EE80 11.44 px (2.215 um); peak 20646; total 2.516e+06; runtime 56 s; recentred no
+  F6 (X +2.25, Y +0.00): offset -0.31, -0.73 px; FWHM 11.23 px (2.174 um), moment FWHM 13.86 px; EE50 6.78 px (1.313 um); EE80 14.21 px (2.751 um); peak 10184; total 1.813e+06; runtime 55 s; recentred no
+  F7 (X -2.25, Y -0.75): offset -2.32, +0.10 px; FWHM 12.24 px (2.370 um), moment FWHM 17.74 px; EE50 8.50 px (1.647 um); EE80 16.91 px (3.275 um); peak 7789; total 1.742e+06; runtime 56 s; recentred no
+  F8 (X +0.00, Y -0.75): offset -0.09, -0.20 px; FWHM 17.00 px (3.292 um), moment FWHM 26.38 px; EE50 13.43 px (2.601 um); EE80 22.44 px (4.345 um); peak 4217; total 2.375e+06; runtime 57 s; recentred no
+  F9 (X +2.25, Y -0.75): offset +2.27, +0.13 px; FWHM 12.39 px (2.400 um), moment FWHM 17.70 px; EE50 8.46 px (1.638 um); EE80 17.03 px (3.299 um); peak 7833; total 1.746e+06; runtime 55 s; recentred no
+
+COUNTS A vs B0 vs B' (B' / A):
+  F1: A 1.078e+06, B0 1.078e+06, B' 1.749e+06, B'/A 1.622, B'/B'(F5) 0.695
+  F2: A 2.086e+06, B0 2.086e+06, B' 2.288e+06, B'/A 1.097, B'/B'(F5) 0.909
+  F3: A 1.078e+06, B0 1.078e+06, B' 1.753e+06, B'/A 1.626, B'/B'(F5) 0.697
+  F4: A 1.142e+06, B0 1.142e+06, B' 1.81e+06, B'/A 1.585, B'/B'(F5) 0.719
+  F5: A 2.546e+06, B0 2.546e+06, B' 2.516e+06, B'/A 0.988, B'/B'(F5) 1.000
+  F6: A 1.142e+06, B0 1.142e+06, B' 1.813e+06, B'/A 1.587, B'/B'(F5) 0.720
+  F7: A 1.058e+06, B0 1.058e+06, B' 1.742e+06, B'/A 1.646, B'/B'(F5) 0.692
+  F8: A 2.098e+06, B0 2.098e+06, B' 2.375e+06, B'/A 1.132, B'/B'(F5) 0.944
+  F9: A 1.059e+06, B0 1.059e+06, B' 1.746e+06, B'/A 1.648, B'/B'(F5) 0.694
+
+C: REFOCUS (A setup), EE80 in px (um) for defocus 0 / +9.56 um / -9.56 um:
+  F1: 19.54 (3.78) / 25.54 (4.95) / 14.86 (2.88)
+  F2: 11.67 (2.26) / 18.24 (3.53) / 10.04 (1.94)
+  F3: 19.52 (3.78) / 25.65 (4.97) / 14.88 (2.88)
+  F4: 10.76 (2.08) / 13.67 (2.65) / 11.54 (2.23)
+  F5: 11.47 (2.22) / 16.14 (3.13) / 12.41 (2.40)
+  F6: 10.86 (2.10) / 13.68 (2.65) / 11.51 (2.23)
+  F7: 16.02 (3.10) / 21.44 (4.15) / 12.98 (2.51)
+  F8: 20.26 (3.92) / 26.44 (5.12) / 14.70 (2.85)
+  F9: 16.04 (3.11) / 21.35 (4.14) / 12.98 (2.51)
+
+RUN FOLDERS (/home/irlab/Desktop/changgon/phosim/runs/):
+  A: 20261112_002011_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_A_F1_A_F1, 20261112_002108_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_A_F2_A_F2, 20261112_002205_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_A_F3_A_F3, 20261112_002301_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_A_F4_A_F4, 20261112_002357_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_A_F5_A_F5, 20261112_002456_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_A_F6_A_F6, 20261112_002552_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_A_F7_A_F7, 20261112_002648_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_A_F8_A_F8, 20261112_002746_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_A_F9_A_F9
+  B0: 20261112_002843_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B0_F1_B0_F1, 20261112_002939_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B0_F2_B0_F2, 20261112_003037_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B0_F3_B0_F3, 20261112_003133_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B0_F4_B0_F4, 20261112_003229_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B0_F5_B0_F5, 20261112_003329_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B0_F6_B0_F6, 20261112_003425_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B0_F7_B0_F7, 20261112_003521_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B0_F8_B0_F8, 20261112_003620_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B0_F9_B0_F9
+  B': 20261112_011053_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_Bp_F1_Bp_F1_rc, 20261112_011150_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_Bp_F2_Bp_F2, 20261112_011346_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_Bp_F3_Bp_F3_rc, 20261112_011443_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_Bp_F4_Bp_F4, 20261112_011540_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_Bp_F5_Bp_F5, 20261112_011638_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_Bp_F6_Bp_F6, 20261112_011735_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_Bp_F7_Bp_F7, 20261112_011832_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_Bp_F8_Bp_F8, 20261112_011931_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_Bp_F9_Bp_F9
+  C+9.56: 20261112_005142_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CpA_F1_CpA_F1, 20261112_005238_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CpA_F2_CpA_F2, 20261112_005442_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CpA_F3_CpA_F3_rc, 20261112_005537_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CpA_F4_CpA_F4, 20261112_005634_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CpA_F5_CpA_F5, 20261112_005733_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CpA_F6_CpA_F6, 20261112_005828_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CpA_F7_CpA_F7, 20261112_005924_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CpA_F8_CpA_F8, 20261112_010023_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CpA_F9_CpA_F9
+  C-9.56: 20261112_010121_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CmA_F1_CmA_F1, 20261112_010218_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CmA_F2_CmA_F2, 20261112_010316_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CmA_F3_CmA_F3, 20261112_010412_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CmA_F4_CmA_F4, 20261112_010508_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CmA_F5_CmA_F5, 20261112_010606_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CmA_F6_CmA_F6, 20261112_010703_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CmA_F7_CmA_F7, 20261112_010759_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CmA_F8_CmA_F8, 20261112_010857_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_CmA_F9_CmA_F9

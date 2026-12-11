@@ -1,0 +1,180 @@
+{
+ "1": {
+  "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_003812_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F1_B_F1_rc",
+  "exit": "0",
+  "elapsed": 53.0,
+  "wall": 54.45559644699097,
+  "empty": false,
+  "a": 47.183699165174524,
+  "b": -15.69920739534441,
+  "c": 0.0,
+  "dx_px": -0.5,
+  "dy_px": -0.5,
+  "fwhm": 2.0,
+  "fwhm_mom": 0.0,
+  "ee50": 0.0,
+  "ee80": 0.0,
+  "peak": 1.0,
+  "total": 1.0,
+  "ee_frac": 1.0,
+  "tries": 2,
+  "first": {
+   "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_003717_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F1_B_F1",
+   "dx_px": 157.5,
+   "dy_px": 304.5,
+   "a": 47.153195844862026,
+   "b": -15.75818048128191
+  }
+ },
+ "2": {
+  "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_003906_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F2_B_F2",
+  "exit": "0",
+  "elapsed": 54.0,
+  "empty": true,
+  "tries": 1,
+  "first": {
+   "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_003906_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F2_B_F2",
+   "dx_px": null,
+   "dy_px": null,
+   "a": null,
+   "b": null
+  }
+ },
+ "3": {
+  "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004001_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F3_B_F3",
+  "exit": "0",
+  "elapsed": 54.0,
+  "empty": true,
+  "tries": 1,
+  "first": {
+   "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004001_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F3_B_F3",
+   "dx_px": null,
+   "dy_px": null,
+   "a": null,
+   "b": null
+  }
+ },
+ "4": {
+  "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004150_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F4_B_F4_rc",
+  "exit": "0",
+  "elapsed": 52.0,
+  "wall": 54.22808027267456,
+  "empty": false,
+  "a": 47.1627757738975,
+  "b": -0.12202342470171822,
+  "c": 0.0,
+  "dx_px": 0.5,
+  "dy_px": -0.5,
+  "fwhm": 2.0,
+  "fwhm_mom": 0.0,
+  "ee50": 0.0,
+  "ee80": 147.56693396557372,
+  "peak": 1.0,
+  "total": 2.0,
+  "ee_frac": 1.0,
+  "tries": 2,
+  "first": {
+   "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004056_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F4_B_F4",
+   "dx_px": 48.5,
+   "dy_px": -410.5,
+   "a": 47.15338268796,
+   "b": -0.04252112001421822
+  }
+ },
+ "5": {
+  "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004245_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F5_B_F5",
+  "exit": "0",
+  "elapsed": 53.0,
+  "empty": true,
+  "tries": 1,
+  "first": {
+   "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004245_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F5_B_F5",
+   "dx_px": null,
+   "dy_px": null,
+   "a": null,
+   "b": null
+  }
+ },
+ "6": {
+  "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004339_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F6_B_F6",
+  "exit": "0",
+  "elapsed": 54.0,
+  "empty": true,
+  "tries": 1,
+  "first": {
+   "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004339_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F6_B_F6",
+   "dx_px": null,
+   "dy_px": null,
+   "a": null,
+   "b": null
+  }
+ },
+ "7": {
+  "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004434_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F7_B_F7",
+  "exit": "0",
+  "elapsed": 54.0,
+  "empty": true,
+  "tries": 1,
+  "first": {
+   "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004434_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F7_B_F7",
+   "dx_px": null,
+   "dy_px": null,
+   "a": null,
+   "b": null
+  }
+ },
+ "8": {
+  "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004625_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F8_B_F8_rc",
+  "exit": "0",
+  "elapsed": 53.0,
+  "wall": 54.74935460090637,
+  "empty": false,
+  "a": 0.05591744744423434,
+  "b": 15.651390186140006,
+  "c": 0.0,
+  "dx_px": 290.5,
+  "dy_px": -476.5,
+  "fwhm": 2.0,
+  "fwhm_mom": 0.0,
+  "ee50": 0.0,
+  "ee80": 0.0,
+  "peak": 1.0,
+  "total": 4.0,
+  "ee_frac": 0.25,
+  "tries": 2,
+  "first": {
+   "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004529_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F8_B_F8",
+   "dx_px": 289.5,
+   "dy_px": -275.5,
+   "a": -0.00015056036826566503,
+   "b": 15.704746787702506
+  }
+ },
+ "9": {
+  "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004815_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F9_B_F9_rc",
+  "exit": "0",
+  "elapsed": 53.0,
+  "wall": 54.73553800582886,
+  "empty": false,
+  "a": -47.08729524363881,
+  "b": 15.650073557099535,
+  "c": 0.0,
+  "dx_px": -0.5,
+  "dy_px": -0.5,
+  "fwhm": 2.0,
+  "fwhm_mom": 0.0,
+  "ee50": 0.0,
+  "ee80": 0.0,
+  "peak": 1.0,
+  "total": 1.0,
+  "ee_frac": 1.0,
+  "tries": 2,
+  "first": {
+   "run": "/home/irlab/Desktop/changgon/phosim/runs/20261112_004720_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_B_F9_B_F9",
+   "dx_px": 350.5,
+   "dy_px": -72.5,
+   "a": -47.155177235826315,
+   "b": 15.664114768037035
+  }
+ }
+}

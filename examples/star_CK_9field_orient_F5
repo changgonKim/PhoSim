@@ -1,0 +1,9 @@
+rightascension 0
+declination 0
+filter 0
+vistime 100000
+rotskypos 0
+rottelpos 0
+object 5 0.0000000000 0.0000000000 20 ../sky/sed_flat.txt 0 0 0 0 0 0 point none none
+object 91 0.0005000000 0.0000000000 19.5 ../sky/sed_flat.txt 0 0 0 0 0 0 point none none
+object 92 0.0000000000 0.0005000000 20.5 ../sky/sed_flat.txt 0 0 0 0 0 0 point none none

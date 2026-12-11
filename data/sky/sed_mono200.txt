@@ -1,0 +1,2 @@
+# Monochromatic 200.0 nm SED (single line -> PhoSim v6.3 monochromatic path, sed.cpp:180-212)
+200.0 1.0
