@@ -1,0 +1,4 @@
+ptest_serial /home/irlab/Desktop/changgon/phosim/runs/20261218_144134_ptest_F1_f9_ptest_serial /home/irlab/Desktop/changgon/phosim/pipeline/field9/inst/ptest_F1
+ptest_par1 /home/irlab/Desktop/changgon/phosim/runs/20261218_144221_ptest_F1_f9_ptest_par1 /home/irlab/Desktop/changgon/phosim/pipeline/field9/inst/ptest_F1
+ptest_par2 /home/irlab/Desktop/changgon/phosim/runs/20261218_144223_ptest_F1_f9_ptest_par2 /home/irlab/Desktop/changgon/phosim/pipeline/field9/inst/ptest_F1
+DONE

@@ -1,0 +1,13 @@
+efl_xp: image (2.094565, -0.000261) mm, centroid px (513.3, 509.6), detected 7034182
+efl_xm: image (-2.094243, -0.000261) mm, centroid px (509.7, 509.6), detected 7034831
+efl_yp: image (0.000161, 2.094095) mm, centroid px (511.5, 511.6), detected 7035662
+efl_ym: image (0.000160, -2.094735) mm, centroid px (511.5, 508.2), detected 7032825
+local focal length at field centre: f_x = 1200.004 mm, f_y = 1200.010 mm
+cross terms (image shift across, per unit tan of field): dY/dtanX 6.53e-05 mm, dX/dtanY 2.51e-04 mm
+F6 (+2.25,+0.00) deg: image (47.15355, 0.04291) mm; (X-X5)/tan(X) = 1200.134 mm
+F4 (-2.25,+0.00) deg: image (-47.15322, 0.04283) mm; (X-X5)/tan(X) = 1200.134 mm
+F2 (+0.00,+0.75) deg: image (0.00016, 15.71321) mm; (Y-Y5)/tan(Y) = 1200.359 mm
+F8 (+0.00,-0.75) deg: image (0.00016, -15.70444) mm; (Y-Y5)/tan(Y) = 1199.636 mm
+F3 (+2.25,+0.75) deg: image (47.15351, 15.75840) mm; (X-X5)/tan(X) = 1200.133 mm; (Y-Y5)/tan(Y) = 1203.811 mm
+F9 (+2.25,-0.75) deg: image (47.15484, -15.66388) mm; (X-X5)/tan(X) = 1200.167 mm; (Y-Y5)/tan(Y) = 1196.537 mm
+1155.4/1200 = 0.9628333333333334

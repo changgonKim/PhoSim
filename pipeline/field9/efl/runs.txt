@@ -1,0 +1,5 @@
+efl_xp /home/irlab/Desktop/changgon/phosim/runs/20261218_144325_efl_xp_f9_efl_xp /home/irlab/Desktop/changgon/phosim/pipeline/field9/inst/efl_xp
+efl_xm /home/irlab/Desktop/changgon/phosim/runs/20261218_144414_efl_xm_f9_efl_xm /home/irlab/Desktop/changgon/phosim/pipeline/field9/inst/efl_xm
+efl_yp /home/irlab/Desktop/changgon/phosim/runs/20261218_144501_efl_yp_f9_efl_yp /home/irlab/Desktop/changgon/phosim/pipeline/field9/inst/efl_yp
+efl_ym /home/irlab/Desktop/changgon/phosim/runs/20261218_144549_efl_ym_f9_efl_ym /home/irlab/Desktop/changgon/phosim/pipeline/field9/inst/efl_ym
+DONE

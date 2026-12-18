@@ -1,0 +1,24 @@
+ps200_old_fine_F5 /home/irlab/Desktop/changgon/phosim/runs/20261218_135842_ps200_old_fine_F5_f9_ps200_old_fine_F5
+Dnops_fine_F5 /home/irlab/Desktop/changgon/phosim/runs/20261218_135915_Dnops_fine_F5_f9_Dnops_fine_F5
+D_fine_F5 /home/irlab/Desktop/changgon/phosim/runs/20261218_135951_D_fine_F5_f9_D_fine_F5
+D_fine_F1 /home/irlab/Desktop/changgon/phosim/runs/20261218_140040_D_fine_F1_f9_D_fine_F1
+D_fine_F2 /home/irlab/Desktop/changgon/phosim/runs/20261218_140128_D_fine_F2_f9_D_fine_F2
+D_fine_F3 /home/irlab/Desktop/changgon/phosim/runs/20261218_140215_D_fine_F3_f9_D_fine_F3
+D_fine_F4 /home/irlab/Desktop/changgon/phosim/runs/20261218_140304_D_fine_F4_f9_D_fine_F4
+D_fine_F6 /home/irlab/Desktop/changgon/phosim/runs/20261218_140351_D_fine_F6_f9_D_fine_F6
+D_fine_F7 /home/irlab/Desktop/changgon/phosim/runs/20261218_140439_D_fine_F7_f9_D_fine_F7
+D_fine_F8 /home/irlab/Desktop/changgon/phosim/runs/20261218_140526_D_fine_F8_f9_D_fine_F8
+D_fine_F9 /home/irlab/Desktop/changgon/phosim/runs/20261218_140614_D_fine_F9_f9_D_fine_F9
+D_big_F5 /home/irlab/Desktop/changgon/phosim/runs/20261218_140701_D_big_F5_f9_D_big_F5
+D_big_F1 /home/irlab/Desktop/changgon/phosim/runs/20261218_140750_D_big_F1_f9_D_big_F1
+D_big_F2 /home/irlab/Desktop/changgon/phosim/runs/20261218_140839_D_big_F2_f9_D_big_F2
+D_big_F3 /home/irlab/Desktop/changgon/phosim/runs/20261218_140928_D_big_F3_f9_D_big_F3
+D_big_F4 /home/irlab/Desktop/changgon/phosim/runs/20261218_141016_D_big_F4_f9_D_big_F4
+D_big_F6 /home/irlab/Desktop/changgon/phosim/runs/20261218_141104_D_big_F6_f9_D_big_F6
+D_big_F7 /home/irlab/Desktop/changgon/phosim/runs/20261218_141153_D_big_F7_f9_D_big_F7
+D_big_F8 /home/irlab/Desktop/changgon/phosim/runs/20261218_141242_D_big_F8_f9_D_big_F8
+D_big_F9 /home/irlab/Desktop/changgon/phosim/runs/20261218_141331_D_big_F9_f9_D_big_F9
+DONE
+Ddiag_huge_big_F1 /home/irlab/Desktop/changgon/phosim/runs/20261218_141425_Ddiag_huge_big_F1_f9_Ddiag_huge_big_F1
+Ddiag_PM_big_F1 /home/irlab/Desktop/changgon/phosim/runs/20261218_141515_Ddiag_PM_big_F1_f9_Ddiag_PM_big_F1
+DIAGDONE

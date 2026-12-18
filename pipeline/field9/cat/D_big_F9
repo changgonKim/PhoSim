@@ -1,0 +1,7 @@
+rightascension 0
+declination 0
+filter 0
+vistime 275000
+rotskypos 0
+rottelpos 0
+object 9 2.2500000000 -0.7494218432 20 ../sky/sed_mono480.txt 0 0 0 0 0 0 point none none

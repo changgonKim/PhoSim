@@ -1,0 +1,4 @@
+F4_s0p116_1e8 /home/irlab/Desktop/changgon/phosim/runs/20261218_170431_F4_s0p116_1e8_f9_F4_s0p116_1e8 /home/irlab/Desktop/changgon/phosim/pipeline/field9/inst/F4_s0p116_1e8
+F7_s0p116_1e8 /home/irlab/Desktop/changgon/phosim/runs/20261218_170431_F7_s0p116_1e8_f9_F7_s0p116_1e8 /home/irlab/Desktop/changgon/phosim/pipeline/field9/inst/F7_s0p116_1e8
+F5_s0p116_1e8 /home/irlab/Desktop/changgon/phosim/runs/20261218_170431_F5_s0p116_1e8_f9_F5_s0p116_1e8 /home/irlab/Desktop/changgon/phosim/pipeline/field9/inst/F5_s0p116_1e8
+DONE
