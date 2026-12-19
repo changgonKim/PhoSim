@@ -1,0 +1,5 @@
+Smooth (no roughness) F5, option-D, fine chip 0.193671875 um = 0.03329 arcsec/pix, 1024 px (+-17"), 1e6 launched, seed 3101
+radius enclosing all but a fraction q of the detected light; outermost pixel with counts; in arcsec and lambda/D (D = 400 mm)
+onaxis_Sfine_1000: lambda/D 0.516", detected 351597; r(all but 0.01) 3.95" = 7.7 l/D; r(all but 0.001) 4.94" = 9.6 l/D; r(all but 0.0001) 5.31" = 10.3 l/D; r(all but 1e-05) 5.55" = 10.8 l/D; outermost lit pixel 5.64" = 10.9 l/D; chip edge 17.0"
+onaxis_Sfine_480: lambda/D 0.248", detected 351598; r(all but 0.01) 1.91" = 7.7 l/D; r(all but 0.001) 2.39" = 9.7 l/D; r(all but 0.0001) 2.61" = 10.6 l/D; r(all but 1e-05) 2.71" = 10.9 l/D; outermost lit pixel 2.75" = 11.1 l/D; chip edge 17.0"
+onaxis_Sfine_200: lambda/D 0.103", detected 351596; r(all but 0.01) 0.81" = 7.9 l/D; r(all but 0.001) 1.05" = 10.2 l/D; r(all but 0.0001) 1.19" = 11.6 l/D; r(all but 1e-05) 1.27" = 12.3 l/D; outermost lit pixel 1.36" = 13.2 l/D; chip edge 17.0"

@@ -1,0 +1,3 @@
+onaxis_Sfine_1000 /home/irlab/Desktop/changgon/phosim/runs/20261219_165412_onaxis_Sfine_1000_f9oa_onaxis_Sfine_1000 /home/irlab/Desktop/changgon/phosim/pipeline/field9/onaxis/inst/onaxis_Sfine_1000
+onaxis_Sfine_480 /home/irlab/Desktop/changgon/phosim/runs/20261219_165412_onaxis_Sfine_480_f9oa_onaxis_Sfine_480 /home/irlab/Desktop/changgon/phosim/pipeline/field9/onaxis/inst/onaxis_Sfine_480
+onaxis_Sfine_200 /home/irlab/Desktop/changgon/phosim/runs/20261219_165412_onaxis_Sfine_200_f9oa_onaxis_Sfine_200 /home/irlab/Desktop/changgon/phosim/pipeline/field9/onaxis/inst/onaxis_Sfine_200

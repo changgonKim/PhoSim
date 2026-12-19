@@ -1,0 +1,59 @@
+2026-12-19 15:46:24 START
+50
+2026-12-19 15:49:59 done onaxis_W_480 exit 0 211
+2026-12-19 15:50:01 done onaxis_R4_480 exit 0 213
+2026-12-19 15:50:03 done onaxis_R4_480_seed2001 exit 0 215
+2026-12-19 15:53:26 done onaxis_W_480_seed2001 exit 0 205
+2026-12-19 15:53:28 done onaxis_S_480 exit 0 206
+2026-12-19 15:53:31 done onaxis_S_480_seed2001 exit 0 207
+2026-12-19 15:56:53 done onaxis_R0_200_seed2001 exit 0 205
+2026-12-19 15:56:57 done onaxis_R0_200_seed2002 exit 0 207
+2026-12-19 15:57:01 done onaxis_R0_200_seed2003 exit 0 206
+2026-12-19 16:00:20 done onaxis_R0_200_seed2004 exit 0 206
+2026-12-19 16:00:26 done onaxis_R0_200_seed2005 exit 0 207
+2026-12-19 16:00:28 done onaxis_R0_200_seed2006 exit 0 205
+2026-12-19 16:03:53 done onaxis_R0_200_seed2007 exit 0 210
+2026-12-19 16:03:57 done onaxis_R0_200_seed2008 exit 0 209
+2026-12-19 16:04:00 done onaxis_R0_200_seed2009 exit 0 210
+2026-12-19 16:07:28 done onaxis_R0_200_seed2010 exit 0 213
+2026-12-19 16:07:31 done onaxis_R1_200 exit 0 212
+2026-12-19 16:07:33 done onaxis_R1_200_seed2001 exit 0 211
+2026-12-19 16:11:08 done onaxis_R2_200_seed2001 exit 0 215
+2026-12-19 16:11:09 done onaxis_R2_200 exit 0 219
+2026-12-19 16:11:11 done onaxis_R3_200 exit 0 216
+2026-12-19 16:14:41 done onaxis_R3_200_seed2001 exit 0 211
+2026-12-19 16:14:55 done onaxis_R4_200 exit 0 223
+2026-12-19 16:14:58 done onaxis_R4_200_seed2001 exit 0 225
+2026-12-19 16:18:11 done onaxis_W_200 exit 0 208
+2026-12-19 16:18:26 done onaxis_S_200 exit 0 206
+2026-12-19 16:18:27 done onaxis_W_200_seed2001 exit 0 209
+2026-12-19 16:21:37 done onaxis_S_200_seed2001 exit 0 204
+2026-12-19 16:21:54 done onaxis_R0_1000_seed2002 exit 0 205
+2026-12-19 16:21:55 done onaxis_R0_1000_seed2001 exit 0 207
+2026-12-19 16:25:05 done onaxis_R0_1000_seed2003 exit 0 206
+2026-12-19 16:25:22 done onaxis_R0_1000_seed2005 exit 0 205
+2026-12-19 16:25:22 done onaxis_R0_1000_seed2004 exit 0 206
+2026-12-19 16:28:32 done onaxis_R0_1000_seed2006 exit 0 205
+2026-12-19 16:28:50 done onaxis_R0_1000_seed2008 exit 0 205
+2026-12-19 16:28:50 done onaxis_R0_1000_seed2007 exit 0 206
+2026-12-19 16:31:59 done onaxis_R0_1000_seed2009 exit 0 205
+2026-12-19 16:32:19 done onaxis_R1_1000 exit 0 206
+2026-12-19 16:32:19 done onaxis_R0_1000_seed2010 exit 0 206
+2026-12-19 16:35:27 done onaxis_R1_1000_seed2001 exit 0 206
+2026-12-19 16:35:46 done onaxis_R2_1000_seed2001 exit 0 205
+2026-12-19 16:35:48 done onaxis_R2_1000 exit 0 207
+2026-12-19 16:38:55 done onaxis_R3_1000 exit 0 206
+2026-12-19 16:39:13 done onaxis_R3_1000_seed2001 exit 0 205
+2026-12-19 16:39:18 done onaxis_R4_1000 exit 0 208
+2026-12-19 16:42:27 done onaxis_R4_1000_seed2001 exit 0 209
+2026-12-19 16:42:40 done onaxis_W_1000 exit 0 205
+2026-12-19 16:42:47 done onaxis_W_1000_seed2001 exit 0 206
+2026-12-19 16:45:40 done onaxis_S_1000 exit 0 191
+2026-12-19 16:45:52 done onaxis_S_1000_seed2001 exit 0 190
+2026-12-19 16:45:52 ALLDONE
+2026-12-19 16:47:38 extra seeds START
+2026-12-19 16:52:14 done onaxis_R4_480_seed2002 exit 0 273
+2026-12-19 16:52:17 done onaxis_R0_200_seed2011 exit 0 277
+2026-12-19 16:52:23 done onaxis_R3_200_seed2002 exit 0 282
+2026-12-19 16:52:23 done onaxis_W_480_seed2002 exit 0 282
+2026-12-19 16:52:23 extra seeds DONE

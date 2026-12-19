@@ -1,0 +1,5 @@
+photons started 100184, reaching detector 35199
+entrance (pupil1 plane)  n= 35199  extent along principal axes 416.03 x 389.71 mm; equal-area circle diameter 402.94 mm; centre (global) (0.31, -4.72, 0.00) mm; rms out-of-plane 0.000 mm; normal [0. 0. 1.]
+PM                       n= 35199  extent along principal axes 416.11 x 407.13 mm; equal-area circle diameter 411.36 mm; centre (global) (0.31, -4.72, -696.94) mm; rms out-of-plane 2.473 mm; normal [-2.000e-04 -2.819e-01  9.594e-01]
+SM                       n= 35199  extent along principal axes 182.29 x 182.28 mm; equal-area circle diameter 182.23 mm; centre (global) (0.14, -383.59, -110.74) mm; rms out-of-plane 1.539 mm; normal [-3.000e-04 -2.223e-01  9.750e-01]
+TM                       n= 35199  extent along principal axes 272.45 x 257.84 mm; equal-area circle diameter 265.27 mm; centre (global) (0.21, -468.34, -793.97) mm; rms out-of-plane 2.256 mm; normal [-3.000e-04 -2.050e-02  9.998e-01]

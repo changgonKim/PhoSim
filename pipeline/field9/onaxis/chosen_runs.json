@@ -1,0 +1,19 @@
+{
+ "R0_200": "onaxis_R0_200_sum",
+ "R0_1000": "onaxis_R0_1000_sum",
+ "R1_1000": "onaxis_R1_1000",
+ "R1_200": "onaxis_R1_200",
+ "R2_1000": "onaxis_R2_1000",
+ "R2_200": "onaxis_R2_200",
+ "R3_1000": "onaxis_R3_1000",
+ "R3_200": "onaxis_R3_200_seed2001",
+ "R4_1000": "onaxis_R4_1000",
+ "R4_200": "onaxis_R4_200",
+ "R4_480": "onaxis_R4_480_seed2001",
+ "S_1000": "onaxis_S_1000",
+ "S_200": "onaxis_S_200",
+ "S_480": "onaxis_S_480",
+ "W_1000": "onaxis_W_1000",
+ "W_200": "onaxis_W_200",
+ "W_480": "onaxis_W_480"
+}

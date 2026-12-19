@@ -1,0 +1,5 @@
+# smooth (no roughness) F5, option-D setup, fine chip 0.193671875 um (0.0333"/pix, +-17"), 1e6 launched, seed 3101; D = 400 mm
+lambda_nm,lambda_over_D_arcsec,r_all_but_1e-2_arcsec,r_all_but_1e-3_arcsec,r_all_but_1e-4_arcsec,r_all_but_1e-5_arcsec,r_outermost_lit_pixel_arcsec,r_outermost_lambda_over_D,run
+1000,0.516,3.95,4.94,5.31,5.55,5.64,10.9,/home/irlab/Desktop/changgon/phosim/runs/20261219_165412_onaxis_Sfine_1000_f9oa_onaxis_Sfine_1000
+480,0.248,1.91,2.39,2.61,2.71,2.75,11.1,/home/irlab/Desktop/changgon/phosim/runs/20261219_165412_onaxis_Sfine_480_f9oa_onaxis_Sfine_480
+200,0.103,0.81,1.05,1.19,1.27,1.36,13.2,/home/irlab/Desktop/changgon/phosim/runs/20261219_165412_onaxis_Sfine_200_f9oa_onaxis_Sfine_200
