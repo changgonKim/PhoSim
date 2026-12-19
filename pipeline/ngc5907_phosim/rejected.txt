@@ -1,0 +1,5 @@
+ngc_s1p0_seed5307 excess -67% (seedcheck_excess.csv); replaced by seed 5351
+ngc_s1p0_seed5311 excess -26%; replaced by seed 5352
+ngc_s1p0_seed5312 excess -9%; replaced by seed 5353
+ngc_s2p0_seed5418 excess -99%; replaced by seed 5451
+ngc_s2p0_seed5423 excess -7%; replaced by seed 5452

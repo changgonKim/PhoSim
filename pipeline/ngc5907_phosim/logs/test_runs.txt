@@ -1,0 +1,2 @@
+orient_1e6 /home/irlab/Desktop/changgon/phosim/runs/20261219_160818_ngc_s1p0_ngc_orient_1e6
+test_1e7_s1p0 /home/irlab/Desktop/changgon/phosim/runs/20261219_160917_ngc_s1p0_ngc_test_1e7

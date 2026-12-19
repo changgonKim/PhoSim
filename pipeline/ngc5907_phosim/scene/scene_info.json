@@ -1,0 +1,61 @@
+{
+ "center": [
+  228.974,
+  56.3288
+ ],
+ "disk": {
+  "hr": 90.0,
+  "z0": 15.0,
+  "ns": 2.0,
+  "trunc_hr": 5,
+  "pa": 155.0,
+  "g_total": 10.51,
+  "mu_peak_pixel_mag_arcsec2": 20.053787829002545
+ },
+ "stream": {
+  "source": "http://www.astro.yale.edu/dokkum/outgoing/ngc5907/NGC_5907_SloanG_sub.fits.gz",
+  "pix_arcsec": 2.49999992549406,
+  "zp": 26.83,
+  "g_total": 14.661175792897117,
+  "center_radec": [
+   228.87645664575064,
+   56.49428923031595
+  ],
+  "noise_sigma_counts_per_pix": 1.5047766488227023,
+  "noise_sigma_mag_arcsec2": 28.37601987065147,
+  "smoothed_sigma_counts": 0.8132650644814591,
+  "threshold": "2 sigma (smoothed), >=150 px",
+  "kept_pixels": 24352,
+  "galaxy_mask": "disk model mu < 29 mag/arcsec^2 or (|R| <= 495.0\" and |z| <= 90.0\")",
+  "region": "within 15.0 arcmin of the galaxy centre",
+  "faintest_kept_mag_arcsec2": 28.29153180321062
+ },
+ "chip_footprint": "fitted chip WCS logs/wcs_orient_1e6.json",
+ "stars": {
+  "n": 10708,
+  "n_dropped_on_galaxy": 23,
+  "median_bp_rp": 1.4126487,
+  "g_total": 5.23598412534923,
+  "brightest_g": [
+   7.49105462055646,
+   7.865882437575677,
+   8.48719751737314,
+   8.527485453286298,
+   8.819864877907873,
+   8.91541531729381,
+   8.934490371213736,
+   9.195810936710854,
+   9.453307187761071,
+   9.879016889979562
+  ]
+ },
+ "photon_share": {
+  "disk": 0.0077083117244730595,
+  "stream": 0.000168456957279494,
+  "stars": 0.9921232313182473,
+  "brightest1": 0.12431897507328257,
+  "brightest5": 0.3464322004987137,
+  "brightest20": 0.5633775682790199,
+  "stars_g_lt_10": 0.4855507604932637
+ }
+}

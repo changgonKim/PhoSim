@@ -1,0 +1,14 @@
+{
+ "launched_test": 10000000.0,
+ "det_over_launched": 0.3519595,
+ "region_pixels": 73110,
+ "unmasked_pixels": 66705,
+ "other_light_mean_counts_per_pix": 0.005187017464957649,
+ "other_light_mag_arcsec2": 29.987738663744004,
+ "signal_counts_per_bin_per_launched": 2.041799888606057e-08,
+ "other_counts_per_bin_per_launched": 5.1870174649576494e-08,
+ "N_required_with_other_light": 2271004874.836294,
+ "N_required_signal_only": 641451744.2716423,
+ "signal_counts_per_bin_at_Nreq": 46.369375004645576,
+ "other_counts_per_bin_at_Nreq": 117.79741948779818
+}
