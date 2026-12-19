@@ -1,0 +1,9 @@
+permirror_PM_480 /home/irlab/Desktop/changgon/phosim/runs/20261219_141244_permirror_PM_480_f9pm_permirror_PM_480 /home/irlab/Desktop/changgon/phosim/pipeline/field9/permirror/inst/permirror_PM_480
+permirror_SM_480 /home/irlab/Desktop/changgon/phosim/runs/20261219_141244_permirror_SM_480_f9pm_permirror_SM_480 /home/irlab/Desktop/changgon/phosim/pipeline/field9/permirror/inst/permirror_SM_480
+permirror_TM_200 /home/irlab/Desktop/changgon/phosim/runs/20261219_141616_permirror_TM_200_f9pm_permirror_TM_200 /home/irlab/Desktop/changgon/phosim/pipeline/field9/permirror/inst/permirror_TM_200
+permirror_SM_200 /home/irlab/Desktop/changgon/phosim/runs/20261219_141615_permirror_SM_200_f9pm_permirror_SM_200 /home/irlab/Desktop/changgon/phosim/pipeline/field9/permirror/inst/permirror_SM_200
+permirror_PM_200 /home/irlab/Desktop/changgon/phosim/runs/20261219_141614_permirror_PM_200_f9pm_permirror_PM_200 /home/irlab/Desktop/changgon/phosim/pipeline/field9/permirror/inst/permirror_PM_200
+permirror_PM_1000 /home/irlab/Desktop/changgon/phosim/runs/20261219_142006_permirror_PM_1000_f9pm_permirror_PM_1000 /home/irlab/Desktop/changgon/phosim/pipeline/field9/permirror/inst/permirror_PM_1000
+permirror_SM_1000 /home/irlab/Desktop/changgon/phosim/runs/20261219_142006_permirror_SM_1000_f9pm_permirror_SM_1000 /home/irlab/Desktop/changgon/phosim/pipeline/field9/permirror/inst/permirror_SM_1000
+permirror_TM_1000 /home/irlab/Desktop/changgon/phosim/runs/20261219_142007_permirror_TM_1000_f9pm_permirror_TM_1000 /home/irlab/Desktop/changgon/phosim/pipeline/field9/permirror/inst/permirror_TM_1000
+permirror_TM_480 /home/irlab/Desktop/changgon/phosim/runs/20261219_142445_permirror_TM_480_f9pm_permirror_TM_480_seed2001 /home/irlab/Desktop/changgon/phosim/pipeline/field9/permirror/inst/permirror_TM_480
