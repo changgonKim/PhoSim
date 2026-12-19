@@ -1,0 +1,2 @@
+# keep every file byte-identical (no line-ending conversion)
+* -text
