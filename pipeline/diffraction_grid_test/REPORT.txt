@@ -1,0 +1,169 @@
+PhoSim v6.3.1 diffraction PSF artifact: pupil-screen FFT grid test (600 nm, on-axis, option D)
+=============================================================================================
+
+Date: 2026-12-20. PhoSim v6.3.1 (stock, 9aa8767); no source, original instrument or original command file was changed.
+Source paths below are relative to phosim-v6.3/source/raytrace/.
+
+SUMMARY
+- Your hypothesis is right. In diffractionmode 1 with a pupilscreen, the diffraction kick is drawn from a
+  tabulated PSF: |FFT|^2 of the pupil screen on a fixed 512 x 512 grid. It is not an analytic Airy pattern.
+- Our 400 mm pupil spans only 16 screen pixels across. So:
+  - the kick stops at 8 lambda/D along x and y, and 11.3 lambda/D on the diagonal. At 600 nm and f/3.0 that is
+    14.4 um (2.48") along x and 20.4 um (3.50") on the diagonal;
+  - the FFT of a pupil sampled with 16 pixels is periodic every 16 lambda/D. The neighbouring copies' wings fold
+    into the outer rings, and the pixelated (staircase) circle adds its own structure. This brightens the rings
+    near the edge.
+- The grid size cannot be changed without a source change, but the pupil sampling within the grid can: it is set by
+  the pupilscreen.fits file and its PSCALE header card, which live in the instrument folder. With a 4x finer pupil
+  (64 px across) the PhoSim X profile at 11-13 um drops by a factor of 3-4. The light reaches 57.6 um along x, and
+  the core metrics change slightly (FWHM X +9%).
+
+
+1. SOURCE READING
+
+1a. How the diffraction angle is sampled (diffractionmode 1)
+- photonloop.cpp:391-395. For diffractionMode == 1 and a non-diffuse source, secondKick(&largeAngle, &photon) adds
+  a diffraction angle to largeAngle, which is added to the photon direction before the ray trace
+  (photonloop.cpp:429).
+- photonmanipulate.cpp:97-144, Image::secondKick:
+  - :101. With pupilscreenMode == 1 and atmospheremode < 2 (atmosphere off), the kick comes from the pupil screen.
+  - :104-121. One uniform random number r picks a screen pixel (i, j) from the normalised cumulative focal-plane
+    distribution screen.focalscreencum: first the row, then the column within it.
+  - :122-128. The kick angle is
+      r = sqrt(i^2 + j^2) * PSCALE * 1e-3 / (SCREEN_SIZE * fine_sizeperpixel * PADDING) * lambda   [rad, lambda in um]
+    with the azimuth atan2(j, i). Kicks are integer multiples of one grid step; there is no jitter within a pixel.
+  - :129-141, the other branch (no pupilscreen): a radial table hffunc built from the native screen.
+- Image::diffraction (photonmanipulate.cpp:147-292, called at photonloop.cpp:368-369) is the spider/edge diffraction.
+  It is called because spidermode defaults to 1 (settings.cpp:92), but with no spiders in structure.txt and no
+  "pupil" obstruction it adds no kick.
+- So the kick is a tabulated FFT PSF, not an analytic Airy pattern.
+
+1b. Where the tabulated PSF comes from
+- telescopesetup.cpp:795-796. A line "pupilscreen" in the instrument's structure.txt sets pupilscreenMode = 1
+  (it can also be set with "pupilscreenmode" in the command file, settings.cpp:481).
+- telescopesetup.cpp:1201. At setup, Image::atmosphereDiffraction is called once (atmosphere off) to build the
+  screen.
+- photonmanipulate.cpp:1449-1560, Image::atmosphereDiffraction:
+  - :1468-1477. It reads <instrument>/pupilscreen.fits. Header cards are read by position (Screen::readScreen,
+    screen.cpp:16-43):
+      card 9 = datamax (amplitude normalisation), card 10 = PADDING, card 11 = PSCALE.
+  - :1477. The 1024 x 1024 file is reduced to the 512 x 512 screen by Screen::downsample (screen.cpp:45-56). Note:
+    that routine uses a row stride of 512 instead of 1024. pipeline/field9/stopD/make_pupilscreen.py already
+    corrects for this by solving for the file that gives the wanted 512 x 512 mask.
+  - :1492-1500. The screen amplitude is set to pupil_values/datamax, with zero phase.
+  - :1511-1513. A 512 x 512 FFT (fftw_plan_dft_2d).
+  - :1519-1535. focalscreen = |FFT|^2, shifted to the centre.
+  - :1539-1546. Its normalised cumulative sum is focalscreencum.
+
+1c. Grid size and pixel scale, and what sets them
+- SCREEN_SIZE = 1024/ATM_RESAMPLE = 512, with ATM_RESAMPLE = 2 (parameters.h:23, :34). This is a compile-time
+  constant; no command, physics or instrument file can change it.
+- fine_sizeperpixel = 10 * ATM_RESAMPLE = 20 (atmospheresetup.cpp:105), also fixed.
+- PADDING and PSCALE come from cards 10 and 11 of pupilscreen.fits. They only enter the kick scale (above).
+- The pupil itself is whatever mask the file holds. For the option-D screen
+  (pipeline/field9/stopD/pupilscreen.fits, make_pupilscreen.py) the mask is the native PhoSim one: a circle of
+  radius 8 screen pixels, i.e. 16 pixels across (208 pixels lit, against pi*8^2 = 201 for a true circle),
+  PADDING 32, PSCALE 25.6.
+  - The kick step is PSCALE*1e-3*lambda/(512*20*32) = lambda/(400 mm * 32) = (lambda/D)/32.
+  - So one screen pixel in the pupil is 400/16 = 25 mm, and the 512-pixel screen spans 12.8 m.
+
+1d. Maximum diffraction angle and sampling at 600 nm
+- In general, the maximum kick along x or y is 256 steps = D_px/2 lambda/D, the diagonal maximum is sqrt(2) times
+  that, and the step is (lambda/D)/(512/D_px). D_px = pupil diameter in screen pixels.
+- lambda/D = 0.6 um / 400 mm = 1.5e-6 rad = 0.309". At f/3.0 (0.17189"/um) that is 1.80 um in the focal plane.
+- Option-D screen (D_px = 16):
+  - step 0.0313 lambda/D = 0.0097" = 0.056 um;
+  - maximum along x/y 8 lambda/D = 2.48" = 14.4 um;
+  - maximum on the diagonal 11.3 lambda/D = 3.50" = 20.4 um.
+- This matches what you saw:
+  - the X profile ends at about 15 um (8 lambda/D on the axis, plus the geometric aberration);
+  - the radial profile ends at about 11 lambda/D = 3.4-3.5" (the corners of the square FFT). The earlier
+    fine-chip limits of 11-13 lambda/D at 200/480/1000 nm (pipeline/field9/onaxis) are the same effect.
+- Mechanism of the bright edge rings:
+  - The FFT of a pupil sampled at 16 pixels is the true pattern repeated every 16 lambda/D, with the copies'
+    wings added. Near 8 lambda/D the nearest copy's wing is as close as the main one's, so the outer rings pick up
+    the most extra light.
+  - The 16-pixel staircase circle also has extra high-frequency structure.
+- Offline emulation of PhoSim's table (emulate_kick.py / emulate_kick.txt: the same 512 FFT of the same masks,
+  compared with the ideal Airy pattern of a 400 mm pupil at f/3.0, 600 nm). For the option-D screen:
+  - X cut / Airy: 2.3 at 9-10 um, 6.0 at 11-12 um, 3.3 at 12-13 um;
+  - azimuthal mean / Airy: 1.8, 2.7 and 1.6 at the same radii;
+  - nothing beyond 14.4 um along x;
+  - energy beyond 8 lambda/D: 0.76% (Airy 2.48%).
+  This matches the 2-3x excess over Zemax at 10-13 um.
+
+
+2. RERUNS WITH FINER PUPIL SAMPLING (no source change)
+Because SCREEN_SIZE is fixed, "finer sampling" means more screen pixels across the same 400 mm pupil. The
+maximum angle grows with D_px, and the focal-plane step grows with it too.
+- New screens, made by make_pupilscreen_fine.py (a generalisation of make_pupilscreen.py; the downsample stride is
+  handled the same way, and the emulated 512 x 512 screen equals the mask exactly):
+  - 2x: D_px 32, PSCALE 51.2, PADDING 32. Step 0.0625 lambda/D = 0.11 um; maximum 16 lambda/D = 28.8 um (x),
+    40.7 um (diagonal).
+  - 4x: D_px 64, PSCALE 102.4, PADDING 32. Step 0.125 lambda/D = 0.225 um; maximum 32 lambda/D = 57.6 um (x),
+    81.5 um (diagonal).
+  - PSCALE = PADDING * D_px / 20 keeps the physical pupil at 400 mm.
+  - The 1x screen made by the same script is identical to the option-D pupilscreen.fits.
+- Runs (run_grid.sh):
+  - Instruments: copies of pipeline/validation_stopD/inst/F5_600_smooth with only pupilscreen.fits replaced.
+  - The same catalog (val600_seed1000: vistime 97700, 7.10e6 launched, seed 1000) and the same command file
+    (pipeline/field9/cmd/cmd_field9_stopD, eventfile 0).
+  - 2.50e6 detected in each run; 22-23 s each.
+  - Run folders: runs.txt.
+- Outputs: pipeline/validation_stopD/phosim_psf_600nm_scr2x.fits.gz and phosim_psf_600nm_scr4x.fits.gz, next to
+  phosim_psf_600nm.fits.gz (1x, seed 1000) and _seed2.fits.gz.
+
+Results (analyze_grid.py / analyze_grid.txt; psfmetrics.py for the core; EE radii)
+                     1x (existing)  2x       4x
+  FWHM X [um]        1.904          1.971    2.080
+  FWHM Y [um]        2.293          2.339    2.360
+  EE50 [um]          1.195          1.207    1.203
+  EE80 [um]          2.170          2.191    2.196
+  EE90 [um]          3.609          3.698    3.724
+  peak               16300          15711    15253
+  light beyond 15 um 0.64%          2.21%    2.42%    (ideal Airy beyond 8 lambda/D = 14.4 um: 2.48%)
+  (Seed-to-seed scatter at 1x: FWHM X 1.6%, other metrics 0.5%.)
+
+X profile through the centroid (3 rows, both sides folded), fraction of total per pixel:
+  r [um]   1x        2x        4x        1x/4x
+  9-10     2.91e-6   2.52e-6   1.71e-6   1.70
+  10-11    2.55e-6   3.41e-6   1.79e-6   1.42
+  11-12    3.72e-6   1.21e-6   9.73e-7   3.82
+  12-13    3.07e-6   1.19e-6   9.47e-7   3.24
+  13-14    1.09e-6   1.07e-6   9.87e-7   1.10
+  14-15    3.20e-7   7.87e-7   7.33e-7   0.44
+  15-16    0         6.44e-7   5.67e-7   0
+Azimuthal profile, 1x/4x: 1.30 at 9-10 um, 1.37 at 10-11, 1.92 at 11-12, 1.90 at 12-13, 2.28 at 13-14 um.
+The 1x profile then falls to zero by about 21 um (the diagonal limit); 2x and 4x continue to 30 um and beyond.
+
+- 4x vs 2x: they agree within about 15% out to 16 um. Beyond about 17 um the 2x profile is 1.3-2x above the 4x
+  one, as 2x approaches its own fold limit (28.8 um). The 4x screen is needed for the outer rings to 30 um.
+- Pixel lattice check: the 4x kick step (0.225 um) is close to the 0.1937 um pixel, so a moire pattern was
+  possible. The pixel rms about the azimuthal mean at 3-10 um is 1.16x Poisson for 4x, 1.17x for 2x and 1.35x for
+  1x (the excess over 1 is the non-round aberrated PSF). No lattice pattern is seen.
+- Core: the finer screens widen FWHM X by 3.5% (2x) and 9% (4x), FWHM Y by 2-3%, and lower the peak by 4-6%.
+  EE50/EE80 change by under 1.2%. The 16-pixel staircase pupil has 3.4% more area than the 400 mm circle and a
+  non-round shape, which made the 1x core slightly too narrow.
+- In the emulation, the 4x table is within about 6% of Airy in the azimuthal mean at 2-16 um. The X cut is within
+  about 0.6-1.3 (the staircase edge still shows along the axes).
+
+
+CAVEATS AND SUGGESTIONS
+- The 4x screen still uses a hard-edged staircase circle (64 px). An even finer pupil (D_px 128, maximum
+  64 lambda/D) or an anti-aliased (grey) edge would cut the remaining structure further. The kick step then grows
+  to 0.45 um at 600 nm, above the 0.19 um pixel, so a finer kick lattice would need either a source change or
+  sub-pixel jitter.
+- The same truncation applies to every option-D run so far (field9, per-mirror, on-axis, NGC 5907). The smooth PSF
+  stops at 8 lambda/D on the axes and 11.3 on the diagonal. Roughness scattering is a separate kick and is not
+  affected, but the diffraction part of the wings at 8-30 lambda/D is wrong there. For the roughness wings at
+  >= 6.7" this matters only at the longest wavelengths (at 1000 nm, 11.3 lambda/D = 5.8").
+- The kick table is the same for every photon (it does not depend on where the photon crosses the pupil). This is
+  how PhoSim combines diffraction with the geometric ray trace.
+
+FILES (pipeline/diffraction_grid_test/)
+REPORT.txt                  this report
+make_pupilscreen_fine.py    builds screens/pupilscreen_x{1,2,4}.fits (+ _mask.npy)
+emulate_kick.py/.txt/.json  offline emulation of PhoSim's kick table vs Airy
+run_grid.sh, runs.txt, wrap_scr*.log   the PhoSim runs (run_grid.sh rebuilds inst/ from screens/)
+analyze_grid.py/.txt/.json  metrics and profiles of the 1x/2x/4x images
+../validation_stopD/phosim_psf_600nm_scr2x.fits.gz, _scr4x.fits.gz   the new PSF images

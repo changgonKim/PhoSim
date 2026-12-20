@@ -1,0 +1,48 @@
+screen 1x: pupil 16 px across, kick step 0.0312 lambda/D = 0.0563 um, max kick along x 8.0 lambda/D = 14.4 um, diagonal 11.3 lambda/D = 20.4 um; energy beyond 8 lambda/D 0.0076 (Airy 0.0248)
+   r [um]   X-cut/Airy   azimuthal/Airy
+    2- 3       1.173        1.113
+    3- 4       0.972        0.909
+    4- 5       1.224        1.174
+    5- 6       0.882        0.836
+    6- 7       1.543        1.171
+    7- 8       1.185        1.043
+    8- 9       0.471        1.145
+    9-10       2.266        1.787
+   10-11       0.987        1.214
+   11-12       5.961        2.677
+   12-13       3.316        1.577
+   13-14       0.297        2.712
+   14-15       0.110        1.444
+   15-16         nan        3.470
+screen 2x: pupil 32 px across, kick step 0.0625 lambda/D = 0.1125 um, max kick along x 16.0 lambda/D = 28.8 um, diagonal 22.6 lambda/D = 40.7 um; energy beyond 8 lambda/D 0.0227 (Airy 0.0248)
+   r [um]   X-cut/Airy   azimuthal/Airy
+    2- 3       1.018        1.029
+    3- 4       0.967        0.973
+    4- 5       1.018        1.045
+    5- 6       0.902        0.945
+    6- 7       0.967        1.040
+    7- 8       0.916        0.965
+    8- 9       1.123        1.028
+    9-10       1.498        1.101
+   10-11       1.791        1.013
+   11-12       0.938        1.223
+   12-13       0.889        0.976
+   13-14       1.303        1.250
+   14-15       1.365        0.949
+   15-16       0.659        1.231
+screen 4x: pupil 64 px across, kick step 0.1250 lambda/D = 0.2250 um, max kick along x 32.0 lambda/D = 57.6 um, diagonal 45.3 lambda/D = 81.5 um; energy beyond 8 lambda/D 0.0246 (Airy 0.0248)
+   r [um]   X-cut/Airy   azimuthal/Airy
+    2- 3       0.996        1.009
+    3- 4       0.970        0.990
+    4- 5       1.043        1.015
+    5- 6       1.011        0.976
+    6- 7       0.999        1.012
+    7- 8       0.988        0.979
+    8- 9       0.868        1.004
+    9-10       0.873        1.012
+   10-11       0.832        0.989
+   11-12       0.844        1.054
+   12-13       0.616        0.976
+   13-14       1.261        1.056
+   14-15       0.792        0.950
+   15-16       1.197        1.038

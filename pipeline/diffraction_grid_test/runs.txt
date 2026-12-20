@@ -1,0 +1,2 @@
+scr4x /home/irlab/Desktop/changgon/phosim/runs/20261220_131214_F5_600_smooth_scr4x_val600_scr4x
+scr2x /home/irlab/Desktop/changgon/phosim/runs/20261220_131214_F5_600_smooth_scr2x_val600_scr2x
