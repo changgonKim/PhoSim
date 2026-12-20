@@ -1,0 +1,14 @@
+                     scr4x_deep (circle)   scr4x_ellip_deep
+launched             2.84e8             2.840e+08
+detected             1.0003e+08         1.0002e+08
+det/launched         0.3522             0.3522
+peak                 609697              619209
+peak/detected        6.0953e-03         6.1906e-03
+centroid (px)        511.468, 510.020   511.481, 510.021
+fwhm_x               2.0029 um (10.342 px)  1.9391 um (10.012 px)
+fwhm_y               2.3409 um (12.087 px)  2.3843 um (12.311 px)
+ee50                 1.2006 um (6.199 px)  1.1941 um (6.166 px)
+ee80                 2.1949 um (11.333 px)  2.1924 um (11.320 px)
+ee90                 3.7141 um (19.177 px)  3.6995 um (19.102 px)
+run-to-run std (um, 1e7 det each): fwhm_x 0.0045, fwhm_y 0.0087, ee50 0.0030, ee80 0.0005, ee90 0.0038
+file /home/irlab/Desktop/changgon/phosim/pipeline/validation_stopD/phosim_psf_600nm_scr4x_ellip_deep.fits.gz (0.3 MB), dtype int32

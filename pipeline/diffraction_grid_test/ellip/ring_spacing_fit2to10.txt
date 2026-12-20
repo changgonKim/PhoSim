@@ -1,0 +1,4 @@
+Mean ring spacing [um] from straight-line fits of ring position vs ring number, rings 2-10 (ring 1 excluded: on the Y cut it is a shoulder of the core)
+expected far-ring spacing lambda*f/D (f = 1200.0 mm at f/3.0 for D = 400 mm; 600 nm): circle 400 mm 1.800; ellipse X 417.0 mm 1.727, Y 390.7 mm 1.843
+phosim_psf_600nm_scr4x_deep.fits.gz      X +1.782 -1.787 mean 1.784 | Y +1.782 -1.776 mean 1.779 | Y/X 0.9970
+phosim_psf_600nm_scr4x_ellip_deep.fits.gz X +1.740 -1.746 mean 1.743 | Y +1.865 -1.846 mean 1.855 | Y/X 1.0641

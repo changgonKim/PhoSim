@@ -1,0 +1,13 @@
+photons started 9981505, reaching the detector 3516548, pupil1-plane points used 3516548
+full width X 416.79 mm (x -208.40 .. 208.39); full width Y 390.67 mm (y -200.81 .. 189.86)
+centroid (0.04, -5.83) mm; covariance xx 10870.3 yy 9542.3 xy -2.66 mm^2
+moment ellipse: full axes 417.04 x 390.74 mm, major axis at 179.89 deg from +X; area 127984 mm^2
+convex-hull area 127954 mm^2 (equal-area circle 403.63 mm)
+boundary-fit ellipse: full axes 417.00 x 390.65 mm, major axis at 179.99 deg, centre offset (-0.04, 0.02) mm
+boundary residual about the boundary-fit ellipse: rms 0.32 mm, max |res| 0.78 mm; about the moment ellipse: rms 0.32 mm, mean -0.03 mm
+half widths about the centroid: +X 208.36, -X 208.43, +Y 195.70, -Y 194.98 mm
+  X width at y-cy = -150 mm: 271.93 mm
+  X width at y-cy = -100 mm: 362.15 mm
+  X width at y-cy =   +0 mm: 416.79 mm
+  X width at y-cy = +100 mm: 359.52 mm
+  X width at y-cy = +150 mm: 271.39 mm
