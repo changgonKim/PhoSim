@@ -1,0 +1,5 @@
+image,total_counts,peak,cx_px,cy_px,dx_from_centre_um,dy_from_centre_um,fwhm_x_px,fwhm_y_px,ee50_px,ee80_px,ee90_px,fwhm_x_um,fwhm_y_um,ee50_um,ee80_um,ee90_um,run
+optionD_seed1000,2500141,16300,511.481,510.016,-0.004,-0.287,9.829,11.842,6.171,11.203,18.633,1.904,2.293,1.195,2.170,3.609,/home/irlab/Desktop/changgon/phosim/runs/20261220_122233_F5_600_smooth_val600_seed1000
+optionD_seed2001,2499349,16106,511.505,510.024,+0.001,-0.286,9.985,11.791,6.150,11.185,18.552,1.934,2.284,1.191,2.166,3.593,/home/irlab/Desktop/changgon/phosim/runs/20261220_122233_F5_600_smooth_val600_seed2001
+old_A_F5,2545828,20803,511.480,511.454,-0.004,-0.009,8.127,9.788,5.936,11.425,21.841,1.574,1.896,1.150,2.213,4.230,/home/irlab/Desktop/changgon/phosim/runs/20261112_002357_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_A_F5_A_F5
+old_Bp_F5,2516465,20646,511.480,511.399,-0.004,-0.020,8.136,9.766,5.888,11.381,21.849,1.576,1.891,1.140,2.204,4.232,/home/irlab/Desktop/changgon/phosim/runs/20261112_011540_CK_messier_XYpol_3mirror_v0.5_6thorder_9field_Bp_F5_Bp_F5

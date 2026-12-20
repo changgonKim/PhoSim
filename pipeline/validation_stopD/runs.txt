@@ -1,0 +1,2 @@
+val600_seed1000 /home/irlab/Desktop/changgon/phosim/runs/20261220_122233_F5_600_smooth_val600_seed1000
+val600_seed2001 /home/irlab/Desktop/changgon/phosim/runs/20261220_122233_F5_600_smooth_val600_seed2001
