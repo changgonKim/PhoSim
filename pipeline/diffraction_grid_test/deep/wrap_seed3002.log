@@ -1,0 +1,262 @@
+run dir : /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002
+events  : OFF (--no-events: eventfile 0 in cmd_noevents.txt)
+command : cd /home/irlab/Desktop/changgon/phosim/phosim-v6.3 && ./phosim /home/irlab/Desktop/changgon/phosim/pipeline/diffraction_grid_test/deep/cat/val600_scr4x_deep_seed3002 -c /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002/cmd_noevents.txt -i /home/irlab/Desktop/changgon/phosim/pipeline/diffraction_grid_test/inst/F5_600_smooth_scr4x -o /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002/output -w /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002/work 
+=== phosim started 2026-12-20 13:22:20
+----------------------------------------------------------------------------------------------------
+Operator
+----------------------------------------------------------------------------------------------------
+Warning Redundant Setting: Using the Parallactic - Rotator input as 0 instead of -90
+----------------------------------------------------------------------------------------------------
+[rightascension] Pointing Right Ascension (degrees)        0.000000
+[declination] Pointing Declination (degrees)               0.000000
+[altitude] Pointing Altitude (degrees)                     71.217825
+[azimuth] Pointing Azimuth (degrees)                       90.000000
+[mjd] Modified Julian Date (days)                          74741.158422
+[date] Date (month/day/year/day-fraction)                  07/06/2063/0.158422
+[rottelpos] Rotator Angle (degrees)                        0.000000
+[moonra] Moon Right Ascension (degrees)                    228.812707
+[moondec] Moon Declination (degrees)                       -23.233711
+[moonphase] Moon Phase (percent)                           81.028281
+[moonalt] Altitude of Moon (degrees)                       -20.502164
+[moonaz] Azimuth of Moon (degrees)                         245.092199
+[sunalt] Altitude of Sun (degrees)                         -31.224151
+[sunaz] Azimuth of Sun (degrees)                           63.205556
+[sunra] Right Ascension of Sun (degrees)                   105.398825
+[sundec] Declination of Sun (degrees)                      22.674290
+[rotskypos] Parallactic - Rotator Angle (degrees)          0.000000
+[pressure] Ambient Pressure (mmHg)                         761.082377
+[waterpressure] Water Vapor Pressure (mmHg)                22.362350
+[humidity] Relative Humidity (%)                           92.496445
+Predicted Rainfall (cm)                                    0.002941
+[temperature] Ambient Temperature (degrees C)              25.280702
+[tempvar] Temperature Variation (degrees/hr)               -0.000048
+----------------------------------------------------------------------------------------------------
+Atmosphere Creator
+----------------------------------------------------------------------------------------------------
+Creating layer 0.
+Creating layer 1.
+Creating layer 2.
+Creating layer 3.
+Creating layer 4.
+Creating layer 5.
+Creating layer 6.
+Creating layer 7.
+----------------------------------------------------------------------------------------------------
+Instrument Configuration
+----------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
+Trim Catalog
+----------------------------------------------------------------------------------------------------
+Found 1 source(s) for sensor chip.
+----------------------------------------------------------------------------------------------------
+Photon Raytrace
+----------------------------------------------------------------------------------------------------
+Installing Universe.
+Building Optics.
+Placing Obstructions.
+Perturbing Design.
+Electrifying Devices.
+Diffracting.
+----------------------------------------------------------------------------------------------------
+Basic Setup
+----------------------------------------------------------------------------------------------------
+[outputdir] Output directory:                              /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002/output
+[outputfilename] Output file name:                         F5_600_smooth_scr4x_e_9999_f0_chip_E000
+[seddir] SED directory:                                    /home/irlab/Desktop/changgon/phosim/phosim-v6.3/data/SEDs
+[imagedir] Image directory:                                /home/irlab/Desktop/changgon/phosim/phosim-v6.3/data/images
+[centroidfile] Output centroid file (0=no/1=yes):          0
+[throughputfile] Output throughput file (0=no/1=yes):      0
+[eventfile] Output event file (0=no/1=yes):                0
+[eventFitsFileName] Output event Fits file name:           F5_600_smooth_scr4x_r_9999_f0_chip_E000
+[bindir] Binary directory:                                 /home/irlab/Desktop/changgon/phosim/phosim-v6.3/bin
+----------------------------------------------------------------------------------------------------
+Module Switches
+----------------------------------------------------------------------------------------------------
+[backgroundmode] Background mode (0=off/1=on):             0
+[telescopemode] Telescope mode (0=off/1=on):               1
+[trackingmode] Tracking mode (0=off/1=on):                 1
+[windshakemode] Wind shake mode (0=off/1=on):              1
+[detectormode] Detector mode (0=off/1=on):                 0
+[diffractionmode] Diffraction mode (0=off/1=on):           1
+[spacemode] Space mode (0=off/1=LEO/2=L1/etc.):            0
+[zernikemode] Zernike mode (0=off/1=on):                   1
+[straylight] Straylight mode (0=off/1=on):                 0
+[aperturemode] Aperture mode (0=normal/1=on):              0
+[ghostonly] Ghost-only mode (0=normal/1=on):               0
+[rotationtracking] Rotation tracking mode (0=normal/1=on): 1
+[saturation] Saturation mode (0=off/1=on):                 0
+[blooming] Blooming mode (0=off/1=on):                     0
+[atmosphericdispersion] Atmos. dispersion (0=off/1=on):    0
+[atmosphericdispcenter] Atmos. disp. ctr. corr.:           1
+[impurityvariation] Impurity variation (0=off/1=on):       0
+[fieldanisotropy] Field anisotropy (0=off/1=on):           0
+[fringing] Fringing (0=off/1=on):                          0
+[deadlayer] Dead layer (0=off/1=on):                       1
+[chargediffusion] Charge diffusion (0=off/1=on):           1
+[sensorrefraction] Sensor refraction (0=off/1=on):         1
+[photoelectric] Photoelectric (0=off/1=on):                1
+[dopingflag] Doping (0=off/1=on):                          1
+[esatflag] E-field saturation (0=off/1=on):                1
+[vsatflag] Velocity saturation (0=off/1=on):               1
+[chargesharing] Charge sharing (0=off/1=on):               0
+[pixelerror] Pixel error (0=off/1=on):                     0
+[coatingmode] Coating mode (0=off/1=on):                   0
+[contaminationmode] Contamination mode (0=off/1=on):       0
+[aberration] Aberration mode (0=off/1=on):                 0
+[precession] Precession mode (0=off/1=on):                 0
+[nutation] Nutation mode (0=off/1=on):                     0
+----------------------------------------------------------------------------------------------------
+Telescope Operator and Bookkeeping
+----------------------------------------------------------------------------------------------------
+Pointing right ascension (degrees):                        0
+Pointing declination (degrees):                            0
+[rotationangle] Rotation angle (rotSkyPos) (degrees):      0
+Angle of spider (rotTelPos) (degrees):                     0
+Zenith angle (degrees):                                    18.7822
+Azimuthal angle (degrees):                                 90
+Filter (number starting with 0):                           0
+Filter Name:                                               none
+Random seed:                                               3002
+Sensor temperature (K):                                    173
+[sensortempdelta] Delta sensor temperature (K):            0
+----------------------------------------------------------------------------------------------------
+Instantaneous Instrument and Site Characteristics
+----------------------------------------------------------------------------------------------------
+[instrdir] Instrument & site directory:                    /home/irlab/Desktop/changgon/phosim/pipeline/diffraction_grid_test/inst/F5_600_smooth_scr4x
+[platescale] Plate scale:                                  10
+[minr] Minimum aperture radius:                            0
+[maxr] Maximum aperture radius:                            340
+[chipid] Chip/Amplifier ID:                                chip
+[centerx] Chip center x (microns):                         0
+[centery] Chip center y (microns):                         0
+[pixelsx] Chip x pixels:                                   1024
+[pixelsy] Chip y pixels:                                   1024
+[minx] Minimum x pixel of amplifier:                       0
+[maxx] Maximum x pixel of amplifier:                       1023
+[miny] Minimum y pixel of amplifier:                       0
+[maxy] Maximum y pixel of amplifier:                       1023
+[driftx] Drift scan x velocity (pixels/s):                    0
+[drifty] Drift scan y velocity (pixels/s):                   0
+[pixelsize] Pixel Size (microns):                          0.193672
+[welldepth] Full well depth:                               100000
+[nbulk] Bulk doping density:                               1.000000e+12
+[nf] Front side doping density:                            0.000000e+00
+[nb] Back side doping density:                             0.000000e+00
+[sf] Front side doping scale:                              0.000000e+00
+[sb] Back side doping scale:                               0.000000e+00
+[sensorthickness] Sensor Thickness (microns):              0.100000
+[overdepbias] Over depletion bias (volts):                 -45.000000
+[sensorTempNominal] Nominal sensor temperature (K):        173.000000
+[qevariation] QE variation:                                0.000000
+[exptime] Exposure time (s):                               390800.000000
+[nsnap] Number of snaps:                                   1
+Number of groups:                                          1
+[nframes] Number of frames:                                1
+[nskip] Number of frames to skip:                          0
+[shuttererror] Shutter error (s):                          0.000000
+[timeoffset] Time offset (s):                              0.000000
+[windjitter] Wind jitter (degrees):                        -8.983609
+[rotationjitter] Rotation jitter (arcseconds):             0.000000
+[elevationjitter] Elevation jitter (arcseconds):           0.000000
+[azimuthjitter] Azimuthal jitter (arcseconds):             0.000000
+[rotatex] Fiducial field angle X (degrees):                -0.000000
+[rotatey] Fiducial field angle Y (degrees):                -0.000000
+[izernike optic# zernike#] Zernike amplitude:              
+0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+0.000000 0.000000 13.014121 0.385545 -0.001911 -0.001637 -0.000501 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 14.156011 0.419374 
+ -0.019140 -0.004953 -0.000216 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 -0.019333 -0.002665 -0.000103 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000065 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+0.000000 0.000000 5.077434 0.089982 0.019690 -0.000029 0.000163 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 5.750064 0.101879 
+ 0.041312 -0.000545 0.000935 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.020841 -0.000051 0.000877 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000344 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+0.000000 0.000000 15.449009 0.169129 0.129001 0.004105 0.001871 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 15.778733 0.172908 
+ 0.258975 0.008149 0.007280 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.129134 0.004247 0.007052 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.002376 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+ 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+[body optic# dof#] Body motion of optics:                  
+0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+3.141593 0.000000 5.995206 0.000000 0.000000 -700.000000 
+3.141593 0.000000 6.056293 0.000000 -381.247300 -112.930600 
+3.141593 0.000000 6.260293 0.000000 -465.337200 -797.787400 
+3.141593 0.000000 6.115228 0.000159 -596.215000 -25.901870 
+0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+[microroughness] Microroughness:                             1
+[toypsf] Toy PSF:                                          0.000000
+[domeseeing] Dome seeing:                                  0.000000
+[groundlevel] Ground level (m):                            0.000000
+[xtellocation] X Telescope location (m):                   0.000000
+[ytellocation] Y Telescope location (m):                   0.000000
+[latitude] Telescope latitude (degrees):                   0.000000
+[longitude] Telescope longitude (degrees):                 0.000000
+[natmospherefile] Number of atmosphere layers:             0
+----------------------------------------------------------------------------------------------------
+Number of Sources: 1
+Photons: 2.84e+07  Photons/cm^2/s: 2.00e-02
+----------------------------------------------------------------------------------------------------
+Photon Raytrace
+commit 9aa8767c95e49dbe8beffa6319ec000ddcccd25f
+----------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
+Type                 Sources Photons/Electrons  ( Sat , Rem , Rej ,  Acc )% Time (s)        Events/s
+----------------------------------------------------------------------------------------------------
+Astro Object m=20.0        1
+----------------------------------------------------------------------------------------------------
+Wall Time =                 0.00 CPU Time =                 0.00
+----------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
+Electron to ADC Image Converter
+----------------------------------------------------------------------------------------------------
+Reading out sensor chip with amplifier chain chip_amplifier
+=== phosim finished 2026-12-20 13:23:26 exit=0 elapsed=66s
+PhoSim run summary: /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002
+command: cd /home/irlab/Desktop/changgon/phosim/phosim-v6.3 && ./phosim /home/irlab/Desktop/changgon/phosim/pipeline/diffraction_grid_test/deep/cat/val600_scr4x_deep_seed3002 -c /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002/cmd_noevents.txt -i /home/irlab/Desktop/changgon/phosim/pipeline/diffraction_grid_test/inst/F5_600_smooth_scr4x -o /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002/output -w /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002/work
+event file: OFF (--no-events: eventfile 0 in cmd_noevents.txt)
+exit status: 0  (OK)
+elapsed: 66 s (1m06s)
+
+output files (2) in /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002/output:
+     17.8 KB  F5_600_smooth_scr4x_a_9999_f0_chip_amplifier_E000.fits.gz
+    247.5 KB  F5_600_smooth_scr4x_e_9999_f0_chip_E000.fits.gz
+
+electron images:
+[F5_600_smooth_scr4x_e_9999_f0_chip_E000.fits.gz]
+  shape            : 1024 x 1024 (nx x ny)
+  min / max / sum  : 0 / 61153 / 1.00056e+07
+  nonzero pixels   : 147551
+  background       : median 0, clipped mean 0.07809, std 0.2683
+  brightest source : peak pixel (x,y)=(511, 510) value 60892
+  centroid (0-based x,y): (511.49, 510.09)   [ds9/FITS 1-based: (512.49, 511.09)]
+  FWHM             : 11.39 px (radial-profile half max), 12.20 px (2nd moments, r<=18.3px, Gaussian-equiv.)
+  ellipticity      : 0.162 (from 2nd moments)
+  encircled energy : EE50 r = 6.10 px, EE80 r = 11.19 px (total within r=300px = 9.98605e+06, 99.8% of all positive flux in image)
+  header           : EXPTIME=390800.0, PIXSIZE=0.193671875, FILTER=(, OBSID=9999, SEED=12893491825594
+
+previews:
+  /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002/png/F5_600_smooth_scr4x_e_9999_f0_chip_E000.png
+
+=== done 2026-12-20 13:23:28

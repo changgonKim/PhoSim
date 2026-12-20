@@ -1,0 +1,10 @@
+seed3002 /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3002
+seed3003 /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3003
+seed3001 /home/irlab/Desktop/changgon/phosim/runs/20261220_132220_F5_600_smooth_scr4x_scr4x_deep_seed3001
+seed3004 /home/irlab/Desktop/changgon/phosim/runs/20261220_132328_F5_600_smooth_scr4x_scr4x_deep_seed3004
+seed3005 /home/irlab/Desktop/changgon/phosim/runs/20261220_132329_F5_600_smooth_scr4x_scr4x_deep_seed3005
+seed3006 /home/irlab/Desktop/changgon/phosim/runs/20261220_132329_F5_600_smooth_scr4x_scr4x_deep_seed3006
+seed3007 /home/irlab/Desktop/changgon/phosim/runs/20261220_132435_F5_600_smooth_scr4x_scr4x_deep_seed3007
+seed3008 /home/irlab/Desktop/changgon/phosim/runs/20261220_132436_F5_600_smooth_scr4x_scr4x_deep_seed3008
+seed3009 /home/irlab/Desktop/changgon/phosim/runs/20261220_132437_F5_600_smooth_scr4x_scr4x_deep_seed3009
+seed3010 /home/irlab/Desktop/changgon/phosim/runs/20261220_132541_F5_600_smooth_scr4x_scr4x_deep_seed3010

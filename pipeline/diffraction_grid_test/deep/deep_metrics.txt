@@ -1,0 +1,14 @@
+                     scr4x (existing)   scr4x_deep
+launched             7.10e6             2.840e+08
+detected             2.5001e+06         1.0003e+08
+det/launched         0.3521             0.3522
+peak                 15253              609697
+peak/detected        6.1009e-03         6.0953e-03
+centroid (px)        511.516, 510.018   511.468, 510.020
+fwhm_x               2.0797 um (10.738 px)  2.0029 um (10.342 px)
+fwhm_y               2.3595 um (12.183 px)  2.3409 um (12.087 px)
+ee50                 1.2029 um (6.211 px)  1.2006 um (6.199 px)
+ee80                 2.1962 um (11.340 px)  2.1949 um (11.333 px)
+ee90                 3.7244 um (19.230 px)  3.7141 um (19.177 px)
+run-to-run std (um, 1e7 det each): fwhm_x 0.0036, fwhm_y 0.0094, ee50 0.0019, ee80 0.0007, ee90 0.0035
+file /home/irlab/Desktop/changgon/phosim/pipeline/validation_stopD/phosim_psf_600nm_scr4x_deep.fits.gz (0.3 MB), dtype int32
